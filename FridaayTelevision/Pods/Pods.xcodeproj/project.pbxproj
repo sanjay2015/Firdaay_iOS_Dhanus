@@ -1,0 +1,749 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09336597BB29BDB448461647E19F5C14 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AE704B3F7EFE27740FC25A5CE60A6651 /* Foundation.framework */; };
+		0C363403BB4B602C5ED8850BE482665F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AE704B3F7EFE27740FC25A5CE60A6651 /* Foundation.framework */; };
+		38AC8BC781E79A368AD4B05B79644258 /* Pods-FridaayTvTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E1B4AB45B48295C318E5300F1A0E0BB5 /* Pods-FridaayTvTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3A6CBCAADAEDFB045805D4E0C76771C5 /* Pods-FridaayTv-FridaayTvUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 33F9BD8F79D6369BDB2B496C7C3B6F19 /* Pods-FridaayTv-FridaayTvUITests-dummy.m */; };
+		57C169CE8B71B440D8137693CA0E9B34 /* Pods-FridaayTv-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6B0789FA21EB945D87C991B3C23CF53C /* Pods-FridaayTv-dummy.m */; };
+		77E41C49D160A983BDDACDF5187889D5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AE704B3F7EFE27740FC25A5CE60A6651 /* Foundation.framework */; };
+		B70CC069195EB01B159CD9F550EA0A11 /* Pods-FridaayTv-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 5DFD351EE11F8801FE4EE2DC69147180 /* Pods-FridaayTv-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CF13177AADF1BF817414BBD29FBAE647 /* Pods-FridaayTvTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 03CD6B872231C6B382295FA1D3680081 /* Pods-FridaayTvTests-dummy.m */; };
+		D1BAF8D516DA45D45BCD793F0FDFE895 /* Pods-FridaayTv-FridaayTvUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 28D38786B8D59564FEB0E3769CD56994 /* Pods-FridaayTv-FridaayTvUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4031CC6F45CC656719B6AB00C99DEED0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 311242CC6C7BDBB80334C662662B155F;
+			remoteInfo = "Pods-FridaayTv";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03CD6B872231C6B382295FA1D3680081 /* Pods-FridaayTvTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FridaayTvTests-dummy.m"; sourceTree = "<group>"; };
+		0714F9C5D9A85A8E8DD05C169EDC20AC /* Pods-FridaayTvTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTvTests.debug.xcconfig"; sourceTree = "<group>"; };
+		12157107D472A5A931EC8C4EA8908C2F /* Pods-FridaayTv-FridaayTvUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTv-FridaayTvUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		28D38786B8D59564FEB0E3769CD56994 /* Pods-FridaayTv-FridaayTvUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FridaayTv-FridaayTvUITests-umbrella.h"; sourceTree = "<group>"; };
+		2D0D28A0F5D0B425BD3035C42007E7EB /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTv-FridaayTvUITests.release.xcconfig"; sourceTree = "<group>"; };
+		33F9BD8F79D6369BDB2B496C7C3B6F19 /* Pods-FridaayTv-FridaayTvUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FridaayTv-FridaayTvUITests-dummy.m"; sourceTree = "<group>"; };
+		5DFD351EE11F8801FE4EE2DC69147180 /* Pods-FridaayTv-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FridaayTv-umbrella.h"; sourceTree = "<group>"; };
+		63A89D2F215EF4C5C0A30AE329AE0FF9 /* Pods-FridaayTvTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FridaayTvTests.modulemap"; sourceTree = "<group>"; };
+		67010C05154D1468711879CA75BF33D4 /* Pods-FridaayTv-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTv-acknowledgements.plist"; sourceTree = "<group>"; };
+		695FDE77BD3FE73B0483B9138333F197 /* Pods-FridaayTv-FridaayTvUITests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FridaayTv-FridaayTvUITests"; path = Pods_FridaayTv_FridaayTvUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B0789FA21EB945D87C991B3C23CF53C /* Pods-FridaayTv-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FridaayTv-dummy.m"; sourceTree = "<group>"; };
+		71E2FB888039CF0AAB98B845B57D5079 /* Pods-FridaayTv */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FridaayTv"; path = Pods_FridaayTv.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		73DAF109035A997656E6407E188AE317 /* Pods-FridaayTv-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTv-Info.plist"; sourceTree = "<group>"; };
+		76905C2207811B1466319A25ACA6E01D /* Pods-FridaayTv-FridaayTvUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTv-FridaayTvUITests-Info.plist"; sourceTree = "<group>"; };
+		8485A369941C807F485E70869D46C1D1 /* Pods-FridaayTv.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FridaayTv.modulemap"; sourceTree = "<group>"; };
+		97ABA65017503FCE06B439FE1CDDEEF6 /* Pods-FridaayTv-FridaayTvUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FridaayTv-FridaayTvUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		9A4D39E170416117591B663884DA1EEB /* Pods-FridaayTvTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTvTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AA0042053AA622979C39F36A284A7F58 /* Pods-FridaayTvTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTvTests.release.xcconfig"; sourceTree = "<group>"; };
+		AE0FC01604DEC2236B001589B5C41328 /* Pods-FridaayTv-FridaayTvUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FridaayTv-FridaayTvUITests.modulemap"; sourceTree = "<group>"; };
+		AE417A18DE9E3BC630EE858C46FEE6EE /* Pods-FridaayTv-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FridaayTv-acknowledgements.markdown"; sourceTree = "<group>"; };
+		AE704B3F7EFE27740FC25A5CE60A6651 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		B0202147FABC10E1AD8F21BBF09B1073 /* Pods-FridaayTvTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayTvTests-Info.plist"; sourceTree = "<group>"; };
+		BC441D97EDEB22ABB1E770DCBA412CA2 /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTv-FridaayTvUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		BDA6DA644EFE467AA8E102EB4F0C80A9 /* Pods-FridaayTvTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FridaayTvTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E1B4AB45B48295C318E5300F1A0E0BB5 /* Pods-FridaayTvTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FridaayTvTests-umbrella.h"; sourceTree = "<group>"; };
+		E56768FE8793B4D37BE22A44DCE859B5 /* Pods-FridaayTv.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTv.debug.xcconfig"; sourceTree = "<group>"; };
+		F462169DE59FBD3F86F5DAE017134BCB /* Pods-FridaayTv.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayTv.release.xcconfig"; sourceTree = "<group>"; };
+		F53B3A537A262888D8B1870E738E7C24 /* Pods-FridaayTvTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FridaayTvTests"; path = Pods_FridaayTvTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		53DA76F3B45CB85CA895E51F67F4210C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09336597BB29BDB448461647E19F5C14 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B46480788F43201418C8B2296729C8EF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77E41C49D160A983BDDACDF5187889D5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF17B2E52CD7E7ADC8050CAC4930C70F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C363403BB4B602C5ED8850BE482665F /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F9FCB3618DC551B524D67B669081319 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DCADEF5968BA4BD0936606315FB57A49 /* tvOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		31D64FDAD495EAFC5201C1E8124ADCD5 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B992A90A988247C304C29667C49BFBBA /* Pods-FridaayTv */,
+				D408CF451E49FE6C4B75E10FB8880CA7 /* Pods-FridaayTv-FridaayTvUITests */,
+				C19067F55236D2509A7298515034AA1E /* Pods-FridaayTvTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		A58D3B30870F111954C03483004C99BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71E2FB888039CF0AAB98B845B57D5079 /* Pods-FridaayTv */,
+				695FDE77BD3FE73B0483B9138333F197 /* Pods-FridaayTv-FridaayTvUITests */,
+				F53B3A537A262888D8B1870E738E7C24 /* Pods-FridaayTvTests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B992A90A988247C304C29667C49BFBBA /* Pods-FridaayTv */ = {
+			isa = PBXGroup;
+			children = (
+				8485A369941C807F485E70869D46C1D1 /* Pods-FridaayTv.modulemap */,
+				AE417A18DE9E3BC630EE858C46FEE6EE /* Pods-FridaayTv-acknowledgements.markdown */,
+				67010C05154D1468711879CA75BF33D4 /* Pods-FridaayTv-acknowledgements.plist */,
+				6B0789FA21EB945D87C991B3C23CF53C /* Pods-FridaayTv-dummy.m */,
+				73DAF109035A997656E6407E188AE317 /* Pods-FridaayTv-Info.plist */,
+				5DFD351EE11F8801FE4EE2DC69147180 /* Pods-FridaayTv-umbrella.h */,
+				E56768FE8793B4D37BE22A44DCE859B5 /* Pods-FridaayTv.debug.xcconfig */,
+				F462169DE59FBD3F86F5DAE017134BCB /* Pods-FridaayTv.release.xcconfig */,
+			);
+			name = "Pods-FridaayTv";
+			path = "Target Support Files/Pods-FridaayTv";
+			sourceTree = "<group>";
+		};
+		C19067F55236D2509A7298515034AA1E /* Pods-FridaayTvTests */ = {
+			isa = PBXGroup;
+			children = (
+				63A89D2F215EF4C5C0A30AE329AE0FF9 /* Pods-FridaayTvTests.modulemap */,
+				BDA6DA644EFE467AA8E102EB4F0C80A9 /* Pods-FridaayTvTests-acknowledgements.markdown */,
+				9A4D39E170416117591B663884DA1EEB /* Pods-FridaayTvTests-acknowledgements.plist */,
+				03CD6B872231C6B382295FA1D3680081 /* Pods-FridaayTvTests-dummy.m */,
+				B0202147FABC10E1AD8F21BBF09B1073 /* Pods-FridaayTvTests-Info.plist */,
+				E1B4AB45B48295C318E5300F1A0E0BB5 /* Pods-FridaayTvTests-umbrella.h */,
+				0714F9C5D9A85A8E8DD05C169EDC20AC /* Pods-FridaayTvTests.debug.xcconfig */,
+				AA0042053AA622979C39F36A284A7F58 /* Pods-FridaayTvTests.release.xcconfig */,
+			);
+			name = "Pods-FridaayTvTests";
+			path = "Target Support Files/Pods-FridaayTvTests";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				1F9FCB3618DC551B524D67B669081319 /* Frameworks */,
+				A58D3B30870F111954C03483004C99BF /* Products */,
+				31D64FDAD495EAFC5201C1E8124ADCD5 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D408CF451E49FE6C4B75E10FB8880CA7 /* Pods-FridaayTv-FridaayTvUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AE0FC01604DEC2236B001589B5C41328 /* Pods-FridaayTv-FridaayTvUITests.modulemap */,
+				97ABA65017503FCE06B439FE1CDDEEF6 /* Pods-FridaayTv-FridaayTvUITests-acknowledgements.markdown */,
+				12157107D472A5A931EC8C4EA8908C2F /* Pods-FridaayTv-FridaayTvUITests-acknowledgements.plist */,
+				33F9BD8F79D6369BDB2B496C7C3B6F19 /* Pods-FridaayTv-FridaayTvUITests-dummy.m */,
+				76905C2207811B1466319A25ACA6E01D /* Pods-FridaayTv-FridaayTvUITests-Info.plist */,
+				28D38786B8D59564FEB0E3769CD56994 /* Pods-FridaayTv-FridaayTvUITests-umbrella.h */,
+				BC441D97EDEB22ABB1E770DCBA412CA2 /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */,
+				2D0D28A0F5D0B425BD3035C42007E7EB /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */,
+			);
+			name = "Pods-FridaayTv-FridaayTvUITests";
+			path = "Target Support Files/Pods-FridaayTv-FridaayTvUITests";
+			sourceTree = "<group>";
+		};
+		DCADEF5968BA4BD0936606315FB57A49 /* tvOS */ = {
+			isa = PBXGroup;
+			children = (
+				AE704B3F7EFE27740FC25A5CE60A6651 /* Foundation.framework */,
+			);
+			name = tvOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0B33FF29B9B2ED5A9F7A753B9B073768 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1BAF8D516DA45D45BCD793F0FDFE895 /* Pods-FridaayTv-FridaayTvUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7390A383074185E3D1A552AD38F322A2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38AC8BC781E79A368AD4B05B79644258 /* Pods-FridaayTvTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED0080B89A36A1EC5AAEB15D55D1BEC6 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B70CC069195EB01B159CD9F550EA0A11 /* Pods-FridaayTv-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		311242CC6C7BDBB80334C662662B155F /* Pods-FridaayTv */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 405FEA841870A1C873816FE29CCAF2DC /* Build configuration list for PBXNativeTarget "Pods-FridaayTv" */;
+			buildPhases = (
+				ED0080B89A36A1EC5AAEB15D55D1BEC6 /* Headers */,
+				A50D0FC80D62D452C2398B7B6B75C895 /* Sources */,
+				53DA76F3B45CB85CA895E51F67F4210C /* Frameworks */,
+				4F4423DA46349F76D89257D11C84C3FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-FridaayTv";
+			productName = Pods_FridaayTv;
+			productReference = 71E2FB888039CF0AAB98B845B57D5079 /* Pods-FridaayTv */;
+			productType = "com.apple.product-type.framework";
+		};
+		93346899157B5924A86E76F8542CA507 /* Pods-FridaayTvTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4E8CF27757E9F800BAAC054D9FA0AAC /* Build configuration list for PBXNativeTarget "Pods-FridaayTvTests" */;
+			buildPhases = (
+				7390A383074185E3D1A552AD38F322A2 /* Headers */,
+				4469FC46C661AF8AE18D77DF99D1E57E /* Sources */,
+				B46480788F43201418C8B2296729C8EF /* Frameworks */,
+				B88834F74B7A0B4F36D59193940F4B0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2119D86A96599CA12070C04A98F04542 /* PBXTargetDependency */,
+			);
+			name = "Pods-FridaayTvTests";
+			productName = Pods_FridaayTvTests;
+			productReference = F53B3A537A262888D8B1870E738E7C24 /* Pods-FridaayTvTests */;
+			productType = "com.apple.product-type.framework";
+		};
+		E5228AEFF88DF480A7CA4B3D0767150A /* Pods-FridaayTv-FridaayTvUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01DA3514A0A1E3F6887B54C91E9E1750 /* Build configuration list for PBXNativeTarget "Pods-FridaayTv-FridaayTvUITests" */;
+			buildPhases = (
+				0B33FF29B9B2ED5A9F7A753B9B073768 /* Headers */,
+				D03FE21A64AD283ACC0297DABBA744FD /* Sources */,
+				CF17B2E52CD7E7ADC8050CAC4930C70F /* Frameworks */,
+				40C6E0D0BBF7E3A1CB2E5536C65B9B2F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-FridaayTv-FridaayTvUITests";
+			productName = Pods_FridaayTv_FridaayTvUITests;
+			productReference = 695FDE77BD3FE73B0483B9138333F197 /* Pods-FridaayTv-FridaayTvUITests */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = A58D3B30870F111954C03483004C99BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				311242CC6C7BDBB80334C662662B155F /* Pods-FridaayTv */,
+				E5228AEFF88DF480A7CA4B3D0767150A /* Pods-FridaayTv-FridaayTvUITests */,
+				93346899157B5924A86E76F8542CA507 /* Pods-FridaayTvTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		40C6E0D0BBF7E3A1CB2E5536C65B9B2F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F4423DA46349F76D89257D11C84C3FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B88834F74B7A0B4F36D59193940F4B0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4469FC46C661AF8AE18D77DF99D1E57E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF13177AADF1BF817414BBD29FBAE647 /* Pods-FridaayTvTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50D0FC80D62D452C2398B7B6B75C895 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57C169CE8B71B440D8137693CA0E9B34 /* Pods-FridaayTv-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D03FE21A64AD283ACC0297DABBA744FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A6CBCAADAEDFB045805D4E0C76771C5 /* Pods-FridaayTv-FridaayTvUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2119D86A96599CA12070C04A98F04542 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-FridaayTv";
+			target = 311242CC6C7BDBB80334C662662B155F /* Pods-FridaayTv */;
+			targetProxy = 4031CC6F45CC656719B6AB00C99DEED0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00484056BF6AD7128FC7826CA1DF5FB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F462169DE59FBD3F86F5DAE017134BCB /* Pods-FridaayTv.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		251A6FC9C5BB44D8D7B83C7E65C7EF1E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2D0D28A0F5D0B425BD3035C42007E7EB /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		589937166F04A720F51B98D8B6041EA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0042053AA622979C39F36A284A7F58 /* Pods-FridaayTvTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		66FC2BFBD8094A098B9487D9138F0BB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+			};
+			name = Release;
+		};
+		7F00821ED4DF46525CB3FB2760675DDF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E56768FE8793B4D37BE22A44DCE859B5 /* Pods-FridaayTv.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9FB3D05C259CD0B39C3BE8C5380EE11C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0714F9C5D9A85A8E8DD05C169EDC20AC /* Pods-FridaayTvTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		C632A69CFFE241E95473ADE415F805EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BC441D97EDEB22ABB1E770DCBA412CA2 /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FD7C5B833E1C3E6EC0D5B029E7B7DF79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01DA3514A0A1E3F6887B54C91E9E1750 /* Build configuration list for PBXNativeTarget "Pods-FridaayTv-FridaayTvUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C632A69CFFE241E95473ADE415F805EF /* Debug */,
+				251A6FC9C5BB44D8D7B83C7E65C7EF1E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		405FEA841870A1C873816FE29CCAF2DC /* Build configuration list for PBXNativeTarget "Pods-FridaayTv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F00821ED4DF46525CB3FB2760675DDF /* Debug */,
+				00484056BF6AD7128FC7826CA1DF5FB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD7C5B833E1C3E6EC0D5B029E7B7DF79 /* Debug */,
+				66FC2BFBD8094A098B9487D9138F0BB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4E8CF27757E9F800BAAC054D9FA0AAC /* Build configuration list for PBXNativeTarget "Pods-FridaayTvTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FB3D05C259CD0B39C3BE8C5380EE11C /* Debug */,
+				589937166F04A720F51B98D8B6041EA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

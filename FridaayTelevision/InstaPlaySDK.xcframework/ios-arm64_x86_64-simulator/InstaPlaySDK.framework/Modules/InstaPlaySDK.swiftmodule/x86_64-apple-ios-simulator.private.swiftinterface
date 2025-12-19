@@ -1,0 +1,2795 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.7.2 (swiftlang-5.7.2.135.5 clang-1400.0.29.51)
+// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -module-name InstaPlaySDK
+// swift-module-flags-ignorable: -enable-bare-slash-regex
+import AVFoundation
+import Darwin
+import Dispatch
+import Foundation
+import GoogleInteractiveMediaAds
+@_exported import InstaPlaySDK
+import MediaPlayer.MPVolumeView
+import MediaPlayer
+import QuartzCore
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+final public class Poly1305 : InstaPlaySDK.Authenticator {
+  public enum Error : Swift.Error {
+    case authenticateError
+    public static func == (a: InstaPlaySDK.Poly1305.Error, b: InstaPlaySDK.Poly1305.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public static let blockSize: Swift.Int
+  public init(key: Swift.Array<Swift.UInt8>)
+  final public func authenticate(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+open class URLBufferedReader : InstaPlaySDK.BufferedReader {
+  public init(uri: Foundation.URL)
+  open func close()
+  open func readLine() -> Swift.String?
+  @objc deinit
+}
+public struct SHA1_2 {
+  public static func hash(_ input: [Swift.UInt8]) -> [Swift.UInt8]
+}
+extension Swift.String {
+  public func sha1() -> [Swift.UInt8]
+}
+public struct ConstraintPriority : Swift.ExpressibleByFloatLiteral, Swift.Equatable, Swift.Strideable {
+  public typealias FloatLiteralType = Swift.Float
+  public let value: Swift.Float
+  public init(floatLiteral value: Swift.Float)
+  public init(_ value: Swift.Float)
+  public static var required: InstaPlaySDK.ConstraintPriority {
+    get
+  }
+  public static var high: InstaPlaySDK.ConstraintPriority {
+    get
+  }
+  public static var medium: InstaPlaySDK.ConstraintPriority {
+    get
+  }
+  public static var low: InstaPlaySDK.ConstraintPriority {
+    get
+  }
+  public static func == (lhs: InstaPlaySDK.ConstraintPriority, rhs: InstaPlaySDK.ConstraintPriority) -> Swift.Bool
+  public func advanced(by n: InstaPlaySDK.ConstraintPriority.FloatLiteralType) -> InstaPlaySDK.ConstraintPriority
+  public func distance(to other: InstaPlaySDK.ConstraintPriority) -> InstaPlaySDK.ConstraintPriority.FloatLiteralType
+  public typealias Stride = InstaPlaySDK.ConstraintPriority.FloatLiteralType
+}
+extension InstaPlaySDK.HMAC {
+  convenience public init(key: Swift.String, variant: InstaPlaySDK.HMAC.Variant = .md5) throws
+}
+extension InstaPlaySDK.AES {
+  convenience public init(key: Swift.String, iv: Swift.String, padding: InstaPlaySDK.Padding = .pkcs7) throws
+}
+@_hasMissingDesignatedInitializers public class Errno {
+  public class func description() -> Swift.String
+  @objc deinit
+}
+@available(*, deprecated, message: "Use websocket(text:binary:pong:connected:disconnected:) instead.")
+public func websocket(_ text: @escaping (InstaPlaySDK.WebSocketSession, Swift.String) -> Swift.Void, _ binary: @escaping (InstaPlaySDK.WebSocketSession, [Swift.UInt8]) -> Swift.Void, _ pong: @escaping (InstaPlaySDK.WebSocketSession, [Swift.UInt8]) -> Swift.Void) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+public func websocket(text: ((InstaPlaySDK.WebSocketSession, Swift.String) -> Swift.Void)? = nil, binary: ((InstaPlaySDK.WebSocketSession, [Swift.UInt8]) -> Swift.Void)? = nil, pong: ((InstaPlaySDK.WebSocketSession, [Swift.UInt8]) -> Swift.Void)? = nil, connected: ((InstaPlaySDK.WebSocketSession) -> Swift.Void)? = nil, disconnected: ((InstaPlaySDK.WebSocketSession) -> Swift.Void)? = nil) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+public class WebSocketSession : Swift.Hashable, Swift.Equatable {
+  public enum WsError : Swift.Error {
+    case unknownOpCode(Swift.String), unMaskedFrame(Swift.String), protocolError(Swift.String), invalidUTF8(Swift.String)
+  }
+  public enum OpCode : Swift.UInt8 {
+    case `continue`, close, ping, pong, text, binary
+    public init?(rawValue: Swift.UInt8)
+    public typealias RawValue = Swift.UInt8
+    public var rawValue: Swift.UInt8 {
+      get
+    }
+  }
+  public enum Control : Swift.Error {
+    case close
+    public static func == (a: InstaPlaySDK.WebSocketSession.Control, b: InstaPlaySDK.WebSocketSession.Control) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  @_hasMissingDesignatedInitializers public class Frame {
+    public var opcode: InstaPlaySDK.WebSocketSession.OpCode
+    public var fin: Swift.Bool
+    public var rsv1: Swift.UInt8
+    public var rsv2: Swift.UInt8
+    public var rsv3: Swift.UInt8
+    public var payload: [Swift.UInt8]
+    @objc deinit
+  }
+  final public let socket: InstaPlaySDK.Socket
+  public init(_ socket: InstaPlaySDK.Socket)
+  @objc deinit
+  public func writeText(_ text: Swift.String)
+  public func writeBinary(_ binary: [Swift.UInt8])
+  public func writeBinary(_ binary: Swift.ArraySlice<Swift.UInt8>)
+  public func writeFrame(_ data: Swift.ArraySlice<Swift.UInt8>, _ op: InstaPlaySDK.WebSocketSession.OpCode, _ fin: Swift.Bool = true)
+  public func writeCloseFrame()
+  public func readFrame() throws -> InstaPlaySDK.WebSocketSession.Frame
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public func == (webSocketSession1: InstaPlaySDK.WebSocketSession, webSocketSession2: InstaPlaySDK.WebSocketSession) -> Swift.Bool
+@_hasMissingDesignatedInitializers public class ConstraintMakerFinalizable {
+  @discardableResult
+  public func labeled(_ label: Swift.String) -> InstaPlaySDK.ConstraintMakerFinalizable
+  public var constraint: InstaPlaySDK.Constraint {
+    get
+  }
+  @objc deinit
+}
+public protocol ConstraintMultiplierTarget {
+  var constraintMultiplierTargetValue: CoreFoundation.CGFloat { get }
+}
+extension Swift.Int : InstaPlaySDK.ConstraintMultiplierTarget {
+  public var constraintMultiplierTargetValue: CoreFoundation.CGFloat {
+    get
+  }
+}
+extension Swift.UInt : InstaPlaySDK.ConstraintMultiplierTarget {
+  public var constraintMultiplierTargetValue: CoreFoundation.CGFloat {
+    get
+  }
+}
+extension Swift.Float : InstaPlaySDK.ConstraintMultiplierTarget {
+  public var constraintMultiplierTargetValue: CoreFoundation.CGFloat {
+    get
+  }
+}
+extension Swift.Double : InstaPlaySDK.ConstraintMultiplierTarget {
+  public var constraintMultiplierTargetValue: CoreFoundation.CGFloat {
+    get
+  }
+}
+extension CoreFoundation.CGFloat : InstaPlaySDK.ConstraintMultiplierTarget {
+  public var constraintMultiplierTargetValue: CoreFoundation.CGFloat {
+    get
+  }
+}
+public protocol ConstraintDSL {
+  var target: Swift.AnyObject? { get }
+  func setLabel(_ value: Swift.String?)
+  func label() -> Swift.String?
+}
+extension InstaPlaySDK.ConstraintDSL {
+  public func setLabel(_ value: Swift.String?)
+  public func label() -> Swift.String?
+}
+public protocol ConstraintBasicAttributesDSL : InstaPlaySDK.ConstraintDSL {
+}
+extension InstaPlaySDK.ConstraintBasicAttributesDSL {
+  public var left: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var top: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var right: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var bottom: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var leading: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var trailing: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var width: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var height: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var centerX: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var centerY: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var edges: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var size: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var center: InstaPlaySDK.ConstraintItem {
+    get
+  }
+}
+public protocol ConstraintAttributesDSL : InstaPlaySDK.ConstraintBasicAttributesDSL {
+}
+extension InstaPlaySDK.ConstraintAttributesDSL {
+  public var baseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  public var lastBaseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  public var firstBaseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leftMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var topMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var rightMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var bottomMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leadingMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var trailingMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerXWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerYWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var margins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class InstaUtil {
+  public static var isLoggingEnabled: Swift.Bool
+  @objc deinit
+}
+public func shareFile(_ path: Swift.String) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+public func shareFilesFromDirectory(_ directoryPath: Swift.String, defaults: [Swift.String] = ["index.html", "default.html"]) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+public func directoryBrowser(_ dir: Swift.String) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+extension Swift.Array where Element == Swift.UInt8 {
+  public func toBase64() -> Swift.String?
+  public init(base64: Swift.String)
+}
+final public class HMAC : InstaPlaySDK.Authenticator {
+  public enum Error : Swift.Error {
+    case authenticateError
+    case invalidInput
+    public static func == (a: InstaPlaySDK.HMAC.Error, b: InstaPlaySDK.HMAC.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum Variant {
+    case sha1, sha256, sha384, sha512, md5
+    public static func == (a: InstaPlaySDK.HMAC.Variant, b: InstaPlaySDK.HMAC.Variant) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public init(key: Swift.Array<Swift.UInt8>, variant: InstaPlaySDK.HMAC.Variant = .md5)
+  final public func authenticate(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+extension Swift.String {
+  public func decryptBase64ToString(cipher: InstaPlaySDK.Cipher) throws -> Swift.String
+  public func decryptBase64(cipher: InstaPlaySDK.Cipher) throws -> Swift.Array<Swift.UInt8>
+}
+extension Swift.Dictionary {
+  public func valueForKey<T>(_ key: Swift.String, isMandatory: Swift.Bool = true) -> T?
+}
+final public class SHA3 {
+  final public let blockSize: Swift.Int
+  final public let digestLength: Swift.Int
+  final public let markByte: Swift.UInt8
+  public enum Variant {
+    case sha224, sha256, sha384, sha512, keccak224, keccak256, keccak384, keccak512
+    public var outputLength: Swift.Int {
+      get
+    }
+    public static func == (a: InstaPlaySDK.SHA3.Variant, b: InstaPlaySDK.SHA3.Variant) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public init(variant: InstaPlaySDK.SHA3.Variant)
+  final public func calculate(for bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+extension InstaPlaySDK.SHA3 : InstaPlaySDK.Updatable {
+  final public func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+}
+extension Swift.String {
+  public static func toBase64(_ data: [Swift.UInt8]) -> Swift.String
+}
+extension InstaPlaySDK.Blowfish {
+  convenience public init(key: Swift.String, iv: Swift.String, padding: InstaPlaySDK.Padding = .pkcs7) throws
+}
+final public class GCM : InstaPlaySDK.BlockMode {
+  public enum Mode {
+    case combined
+    case detached
+    public static func == (a: InstaPlaySDK.GCM.Mode, b: InstaPlaySDK.GCM.Mode) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  final public let options: InstaPlaySDK.BlockModeOption
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    case fail
+    public static func == (a: InstaPlaySDK.GCM.Error, b: InstaPlaySDK.GCM.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  final public var authenticationTag: Swift.Array<Swift.UInt8>?
+  public init(iv: Swift.Array<Swift.UInt8>, additionalAuthenticatedData: Swift.Array<Swift.UInt8>? = nil, tagLength: Swift.Int = 16, mode: InstaPlaySDK.GCM.Mode = .detached)
+  convenience public init(iv: Swift.Array<Swift.UInt8>, authenticationTag: Swift.Array<Swift.UInt8>, additionalAuthenticatedData: Swift.Array<Swift.UInt8>? = nil, mode: InstaPlaySDK.GCM.Mode = .detached)
+  final public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+  @objc deinit
+}
+extension InstaPlaySDK.PKCS5 {
+  public struct PBKDF2 {
+    public enum Error : Swift.Error {
+      case invalidInput
+      case derivedKeyTooLong
+      public static func == (a: InstaPlaySDK.PKCS5.PBKDF2.Error, b: InstaPlaySDK.PKCS5.PBKDF2.Error) -> Swift.Bool
+      public func hash(into hasher: inout Swift.Hasher)
+      public var hashValue: Swift.Int {
+        get
+      }
+    }
+    public init(password: Swift.Array<Swift.UInt8>, salt: Swift.Array<Swift.UInt8>, iterations: Swift.Int = 4096, keyLength: Swift.Int? = nil, variant: InstaPlaySDK.HMAC.Variant = .sha256) throws
+    public func calculate() throws -> Swift.Array<Swift.UInt8>
+  }
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class ConstraintMakerExtendable : InstaPlaySDK.ConstraintMakerRelatable {
+  public var left: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var top: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var bottom: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var right: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var leading: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var trailing: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var width: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var height: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var centerX: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var centerY: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var baseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var lastBaseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  public var firstBaseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leftMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var rightMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var topMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var bottomMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leadingMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var trailingMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerXWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerYWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var edges: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var size: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var margins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor(unsafe) public class AdvertIndicatorView : UIKit.UIView {
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  @_Concurrency.MainActor(unsafe) public func setupIndicatorProperty(indicatorWidth: CoreFoundation.CGFloat, indicatorColor: UIKit.UIColor)
+  @_Concurrency.MainActor(unsafe) public func setupUp(adPositions: [Swift.Double])
+  @_Concurrency.MainActor(unsafe) public func resetIndicators()
+  @objc deinit
+}
+public typealias ConstraintInsets = UIKit.UIEdgeInsets
+final public class MD5 {
+  public init()
+  final public func calculate(for bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+extension InstaPlaySDK.MD5 : InstaPlaySDK.Updatable {
+  final public func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+}
+public func scopes(_ scope: @escaping InstaPlaySDK.Closure) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+public typealias Closure = () -> Swift.Void
+public var idd: Swift.String?
+public var dir: Swift.String?
+public var rel: Swift.String?
+public var rev: Swift.String?
+public var alt: Swift.String?
+public var forr: Swift.String?
+public var src: Swift.String?
+public var type: Swift.String?
+public var href: Swift.String?
+public var text: Swift.String?
+public var abbr: Swift.String?
+public var size: Swift.String?
+public var face: Swift.String?
+public var char: Swift.String?
+public var cite: Swift.String?
+public var span: Swift.String?
+public var data: Swift.String?
+public var axis: Swift.String?
+public var Name: Swift.String?
+public var name: Swift.String?
+public var code: Swift.String?
+public var link: Swift.String?
+public var lang: Swift.String?
+public var cols: Swift.String?
+public var rows: Swift.String?
+public var ismap: Swift.String?
+public var shape: Swift.String?
+public var style: Swift.String?
+public var alink: Swift.String?
+public var width: Swift.String?
+public var rules: Swift.String?
+public var align: Swift.String?
+public var frame: Swift.String?
+public var vlink: Swift.String?
+public var deferr: Swift.String?
+public var color: Swift.String?
+public var media: Swift.String?
+public var title: Swift.String?
+public var scope: Swift.String?
+public var classs: Swift.String?
+public var manifest: Swift.String?
+public var value: Swift.String?
+public var clear: Swift.String?
+public var start: Swift.String?
+public var label: Swift.String?
+public var action: Swift.String?
+public var height: Swift.String?
+public var method: Swift.String?
+public var acceptt: Swift.String?
+public var object: Swift.String?
+public var scheme: Swift.String?
+public var coords: Swift.String?
+public var usemap: Swift.String?
+public var onblur: Swift.String?
+public var nohref: Swift.String?
+public var nowrap: Swift.String?
+public var hspace: Swift.String?
+public var border: Swift.String?
+public var valign: Swift.String?
+public var vspace: Swift.String?
+public var onload: Swift.String?
+public var target: Swift.String?
+public var prompt: Swift.String?
+public var onfocus: Swift.String?
+public var enctype: Swift.String?
+public var onclick: Swift.String?
+public var ontouchstart: Swift.String?
+public var onkeyup: Swift.String?
+public var profile: Swift.String?
+public var version: Swift.String?
+public var onreset: Swift.String?
+public var charset: Swift.String?
+public var standby: Swift.String?
+public var colspan: Swift.String?
+public var charoff: Swift.String?
+public var classid: Swift.String?
+public var compact: Swift.String?
+public var declare: Swift.String?
+public var rowspan: Swift.String?
+public var checked: Swift.String?
+public var archive: Swift.String?
+public var bgcolor: Swift.String?
+public var content: Swift.String?
+public var noshade: Swift.String?
+public var summary: Swift.String?
+public var headers: Swift.String?
+public var onselect: Swift.String?
+public var readonly: Swift.String?
+public var tabindex: Swift.String?
+public var onchange: Swift.String?
+public var noresize: Swift.String?
+public var disabled: Swift.String?
+public var longdesc: Swift.String?
+public var codebase: Swift.String?
+public var language: Swift.String?
+public var datetime: Swift.String?
+public var selected: Swift.String?
+public var hreflang: Swift.String?
+public var onsubmit: Swift.String?
+public var multiple: Swift.String?
+public var onunload: Swift.String?
+public var codetype: Swift.String?
+public var scrolling: Swift.String?
+public var onkeydown: Swift.String?
+public var maxlength: Swift.String?
+public var valuetype: Swift.String?
+public var accesskey: Swift.String?
+public var onmouseup: Swift.String?
+public var autofocus: Swift.String?
+public var onkeypress: Swift.String?
+public var ondblclick: Swift.String?
+public var onmouseout: Swift.String?
+public var httpEquiv: Swift.String?
+public var dataText: Swift.String?
+public var background: Swift.String?
+public var onmousemove: Swift.String?
+public var onmouseover: Swift.String?
+public var cellpadding: Swift.String?
+public var onmousedown: Swift.String?
+public var frameborder: Swift.String?
+public var marginwidth: Swift.String?
+public var cellspacing: Swift.String?
+public var placeholder: Swift.String?
+public var marginheight: Swift.String?
+public var acceptCharset: Swift.String?
+public var inner: Swift.String?
+public func a(_ closure: () -> Swift.Void)
+public func b(_ closure: () -> Swift.Void)
+public func i(_ closure: () -> Swift.Void)
+public func p(_ closure: () -> Swift.Void)
+public func q(_ closure: () -> Swift.Void)
+public func s(_ closure: () -> Swift.Void)
+public func u(_ closure: () -> Swift.Void)
+public func br(_ closure: () -> Swift.Void)
+public func dd(_ closure: () -> Swift.Void)
+public func dl(_ closure: () -> Swift.Void)
+public func dt(_ closure: () -> Swift.Void)
+public func em(_ closure: () -> Swift.Void)
+public func hr(_ closure: () -> Swift.Void)
+public func li(_ closure: () -> Swift.Void)
+public func ol(_ closure: () -> Swift.Void)
+public func rp(_ closure: () -> Swift.Void)
+public func rt(_ closure: () -> Swift.Void)
+public func td(_ closure: () -> Swift.Void)
+public func th(_ closure: () -> Swift.Void)
+public func tr(_ closure: () -> Swift.Void)
+public func tt(_ closure: () -> Swift.Void)
+public func ul(_ closure: () -> Swift.Void)
+public func ul<T>(_ collection: T, _ closure: @escaping (T.Iterator.Element) -> Swift.Void) where T : Swift.Sequence
+public func h1(_ closure: () -> Swift.Void)
+public func h2(_ closure: () -> Swift.Void)
+public func h3(_ closure: () -> Swift.Void)
+public func h4(_ closure: () -> Swift.Void)
+public func h5(_ closure: () -> Swift.Void)
+public func h6(_ closure: () -> Swift.Void)
+public func bdi(_ closure: () -> Swift.Void)
+public func bdo(_ closure: () -> Swift.Void)
+public func big(_ closure: () -> Swift.Void)
+public func col(_ closure: () -> Swift.Void)
+public func del(_ closure: () -> Swift.Void)
+public func dfn(_ closure: () -> Swift.Void)
+public func dir(_ closure: () -> Swift.Void)
+public func div(_ closure: () -> Swift.Void)
+public func img(_ closure: () -> Swift.Void)
+public func ins(_ closure: () -> Swift.Void)
+public func kbd(_ closure: () -> Swift.Void)
+public func map(_ closure: () -> Swift.Void)
+public func nav(_ closure: () -> Swift.Void)
+public func pre(_ closure: () -> Swift.Void)
+public func rtc(_ closure: () -> Swift.Void)
+public func sub(_ closure: () -> Swift.Void)
+public func sup(_ closure: () -> Swift.Void)
+public func varr(_ closure: () -> Swift.Void)
+public func wbr(_ closure: () -> Swift.Void)
+public func xmp(_ closure: () -> Swift.Void)
+public func abbr(_ closure: () -> Swift.Void)
+public func area(_ closure: () -> Swift.Void)
+public func base(_ closure: () -> Swift.Void)
+public func body(_ closure: () -> Swift.Void)
+public func cite(_ closure: () -> Swift.Void)
+public func code(_ closure: () -> Swift.Void)
+public func data(_ closure: () -> Swift.Void)
+public func font(_ closure: () -> Swift.Void)
+public func form(_ closure: () -> Swift.Void)
+public func head(_ closure: () -> Swift.Void)
+public func html(_ closure: () -> Swift.Void)
+public func link(_ closure: () -> Swift.Void)
+public func main(_ closure: () -> Swift.Void)
+public func mark(_ closure: () -> Swift.Void)
+public func menu(_ closure: () -> Swift.Void)
+public func meta(_ closure: () -> Swift.Void)
+public func nobr(_ closure: () -> Swift.Void)
+public func ruby(_ closure: () -> Swift.Void)
+public func samp(_ closure: () -> Swift.Void)
+public func span(_ closure: () -> Swift.Void)
+public func time(_ closure: () -> Swift.Void)
+public func aside(_ closure: () -> Swift.Void)
+public func audio(_ closure: () -> Swift.Void)
+public func blink(_ closure: () -> Swift.Void)
+public func embed(_ closure: () -> Swift.Void)
+public func frame(_ closure: () -> Swift.Void)
+public func image(_ closure: () -> Swift.Void)
+public func input(_ closure: () -> Swift.Void)
+public func label(_ closure: () -> Swift.Void)
+public func meter(_ closure: () -> Swift.Void)
+public func param(_ closure: () -> Swift.Void)
+public func small(_ closure: () -> Swift.Void)
+public func style(_ closure: () -> Swift.Void)
+public func table(_ closure: () -> Swift.Void)
+public func table<T>(_ collection: T, closure: @escaping (T.Iterator.Element) -> Swift.Void) where T : Swift.Sequence
+public func tbody(_ closure: () -> Swift.Void)
+public func tbody<T>(_ collection: T, closure: @escaping (T.Iterator.Element) -> Swift.Void) where T : Swift.Sequence
+public func tfoot(_ closure: () -> Swift.Void)
+public func thead(_ closure: () -> Swift.Void)
+public func title(_ closure: () -> Swift.Void)
+public func track(_ closure: () -> Swift.Void)
+public func video(_ closure: () -> Swift.Void)
+public func applet(_ closure: () -> Swift.Void)
+public func button(_ closure: () -> Swift.Void)
+public func canvas(_ closure: () -> Swift.Void)
+public func center(_ closure: () -> Swift.Void)
+public func dialog(_ closure: () -> Swift.Void)
+public func figure(_ closure: () -> Swift.Void)
+public func footer(_ closure: () -> Swift.Void)
+public func header(_ closure: () -> Swift.Void)
+public func hgroup(_ closure: () -> Swift.Void)
+public func iframe(_ closure: () -> Swift.Void)
+public func keygen(_ closure: () -> Swift.Void)
+public func legend(_ closure: () -> Swift.Void)
+public func object(_ closure: () -> Swift.Void)
+public func option(_ closure: () -> Swift.Void)
+public func output(_ closure: () -> Swift.Void)
+public func script(_ closure: () -> Swift.Void)
+public func select(_ closure: () -> Swift.Void)
+public func shadow(_ closure: () -> Swift.Void)
+public func source(_ closure: () -> Swift.Void)
+public func spacer(_ closure: () -> Swift.Void)
+public func strike(_ closure: () -> Swift.Void)
+public func strong(_ closure: () -> Swift.Void)
+public func acronym(_ closure: () -> Swift.Void)
+public func address(_ closure: () -> Swift.Void)
+public func article(_ closure: () -> Swift.Void)
+public func bgsound(_ closure: () -> Swift.Void)
+public func caption(_ closure: () -> Swift.Void)
+public func command(_ closure: () -> Swift.Void)
+public func content(_ closure: () -> Swift.Void)
+public func details(_ closure: () -> Swift.Void)
+public func elementt(_ closure: () -> Swift.Void)
+public func isindex(_ closure: () -> Swift.Void)
+public func listing(_ closure: () -> Swift.Void)
+public func marquee(_ closure: () -> Swift.Void)
+public func noembed(_ closure: () -> Swift.Void)
+public func picture(_ closure: () -> Swift.Void)
+public func section(_ closure: () -> Swift.Void)
+public func summary(_ closure: () -> Swift.Void)
+public func basefont(_ closure: () -> Swift.Void)
+public func colgroup(_ closure: () -> Swift.Void)
+public func datalist(_ closure: () -> Swift.Void)
+public func fieldset(_ closure: () -> Swift.Void)
+public func frameset(_ closure: () -> Swift.Void)
+public func menuitem(_ closure: () -> Swift.Void)
+public func multicol(_ closure: () -> Swift.Void)
+public func noframes(_ closure: () -> Swift.Void)
+public func noscript(_ closure: () -> Swift.Void)
+public func optgroup(_ closure: () -> Swift.Void)
+public func progress(_ closure: () -> Swift.Void)
+public func template(_ closure: () -> Swift.Void)
+public func textarea(_ closure: () -> Swift.Void)
+public func plaintext(_ closure: () -> Swift.Void)
+public func javascript(_ closure: () -> Swift.Void)
+public func blockquote(_ closure: () -> Swift.Void)
+public func figcaption(_ closure: () -> Swift.Void)
+public func stylesheet(_ closure: () -> Swift.Void)
+public func element(_ node: Swift.String, _ closure: () -> Swift.Void)
+public func element(_ node: Swift.String, _ attrs: [Swift.String : Swift.String?] = [:], _ closure: () -> Swift.Void)
+@objc public protocol InstaPlayMultiQualityProtocol {
+  @objc var playURL: Foundation.URL { get set }
+  @objc var qualityName: Swift.String { get set }
+}
+public protocol InstaPlayControlViewDelegate : AnyObject {
+  func controlViewDidChooseDefinition(_ index: Swift.Int)
+  func controlViewDidPressOnReplay()
+}
+public protocol InstaPlayCustomControlView : AnyObject {
+  var delegate: InstaPlaySDK.InstaPlayControlViewDelegate? { get set }
+  var playerTitleLabel: UIKit.UILabel? { get }
+  var playerCurrentTimeLabel: UIKit.UILabel? { get }
+  var playerTotalTimeLabel: UIKit.UILabel? { get }
+  var playerPlayButton: UIKit.UIButton? { get }
+  var playerFullScreenButton: UIKit.UIButton? { get }
+  var playerBackButton: UIKit.UIButton? { get }
+  var playerReplayButton: UIKit.UIButton? { get }
+  var playerRatioButton: UIKit.UIButton? { get }
+  var playerTimeSlider: UIKit.UISlider? { get }
+  var playerProgressView: UIKit.UIProgressView? { get }
+  var playerSlowButton: UIKit.UIButton? { get }
+  var playerMirrorButton: UIKit.UIButton? { get }
+  var playerVideoTrackButton: UIKit.UIButton? { get }
+  var playerAudioTrackButton: UIKit.UIButton? { get }
+  var playerCaptionTrackButton: UIKit.UIButton? { get }
+  var playerHDSwitchButton: UIKit.UIButton? { get }
+  var advertIndicatorView: InstaPlaySDK.AdvertIndicatorView? { get }
+  var muteButton: UIKit.UIButton? { get }
+  var getView: UIKit.UIView { get }
+  func updateUI(_ isForFullScreen: Swift.Bool)
+  func showLoader()
+  func hideLoader()
+  func showPlayerUIComponents(isMediaComplete: Swift.Bool)
+  func hidePlayerUIComponents(isMediaComplete: Swift.Bool)
+  func showPlayToTheEndView()
+  func showSeekToView(_ to: Foundation.TimeInterval, isAdd: Swift.Bool)
+  func hideSeekToView()
+  func showCoverWithLink(_ cover: Swift.String)
+  func hideCoverImageView()
+  func showCoverImageView()
+  func showGuidelineView(isFromRedyToPlay: Swift.Bool)
+  func aspectRatioChanged(_ state: InstaPlaySDK.PlayerAspectRatio)
+  func playerPlayTimeChanged(currentTime: Foundation.TimeInterval, totalTime: Foundation.TimeInterval)
+}
+public protocol PaddingProtocol {
+  func add(to: Swift.Array<Swift.UInt8>, blockSize: Swift.Int) -> Swift.Array<Swift.UInt8>
+  func remove(from: Swift.Array<Swift.UInt8>, blockSize: Swift.Int?) -> Swift.Array<Swift.UInt8>
+}
+public enum Padding : InstaPlaySDK.PaddingProtocol {
+  case noPadding, zeroPadding, pkcs7, pkcs5
+  public func add(to: Swift.Array<Swift.UInt8>, blockSize: Swift.Int) -> Swift.Array<Swift.UInt8>
+  public func remove(from: Swift.Array<Swift.UInt8>, blockSize: Swift.Int?) -> Swift.Array<Swift.UInt8>
+  public static func == (a: InstaPlaySDK.Padding, b: InstaPlaySDK.Padding) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+open class MediaPlaylist {
+  open var programId: Swift.Int
+  open var bandwidth: Swift.Int
+  open var path: Swift.String?
+  open var version: Swift.Int?
+  open var targetDuration: Swift.Int?
+  open var mediaSequence: Swift.Int?
+  public init()
+  open func addSegment(_ segment: InstaPlaySDK.MediaSegment)
+  open func getSegment(_ index: Swift.Int) -> InstaPlaySDK.MediaSegment?
+  open func getSegmentCount() -> Swift.Int
+  open func duration() -> Swift.Float
+  open func getMaster() -> InstaPlaySDK.MasterPlaylist?
+  @objc deinit
+}
+@available(*, renamed: "Digest")
+public typealias Hash = InstaPlaySDK.Digest
+public struct Digest {
+  public static func md5(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha1(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha224(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha256(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha384(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha512(_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  public static func sha2(_ bytes: Swift.Array<Swift.UInt8>, variant: InstaPlaySDK.SHA2.Variant) -> Swift.Array<Swift.UInt8>
+  public static func sha3(_ bytes: Swift.Array<Swift.UInt8>, variant: InstaPlaySDK.SHA3.Variant) -> Swift.Array<Swift.UInt8>
+}
+@available(iOS 9.0, *)
+public typealias ConstraintLayoutGuide = UIKit.UILayoutGuide
+public struct CCM {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    case invalidParameter
+    case fail
+    public static func == (a: InstaPlaySDK.CCM.Error, b: InstaPlaySDK.CCM.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public var authenticationTag: Swift.Array<Swift.UInt8>?
+  public init(iv: Swift.Array<Swift.UInt8>, tagLength: Swift.Int, messageLength: Swift.Int, additionalAuthenticatedData: Swift.Array<Swift.UInt8>? = nil)
+  public init(iv: Swift.Array<Swift.UInt8>, tagLength: Swift.Int, messageLength: Swift.Int, authenticationTag: Swift.Array<Swift.UInt8>, additionalAuthenticatedData: Swift.Array<Swift.UInt8>? = nil)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+public enum PKCS7 {
+}
+open class ManifestBuilder {
+  public init()
+  open func parseMasterPlaylistFromString(_ string: Swift.String, onMediaPlaylist: ((_ playlist: InstaPlaySDK.MediaPlaylist) -> Swift.Void)? = nil) -> InstaPlaySDK.MasterPlaylist
+  open func parseMasterPlaylistFromFile(_ path: Swift.String, onMediaPlaylist: ((_ playlist: InstaPlaySDK.MediaPlaylist) -> Swift.Void)? = nil) -> InstaPlaySDK.MasterPlaylist
+  open func parseMasterPlaylistFromURL(_ url: Foundation.URL, onMediaPlaylist: ((_ playlist: InstaPlaySDK.MediaPlaylist) -> Swift.Void)? = nil) -> InstaPlaySDK.MasterPlaylist
+  open func parseMediaPlaylistFromString(_ string: Swift.String, mediaPlaylist: InstaPlaySDK.MediaPlaylist = MediaPlaylist(), onMediaSegment: ((_ segment: InstaPlaySDK.MediaSegment) -> Swift.Void)? = nil) -> InstaPlaySDK.MediaPlaylist
+  open func parseMediaPlaylistFromFile(_ path: Swift.String, mediaPlaylist: InstaPlaySDK.MediaPlaylist = MediaPlaylist(), onMediaSegment: ((_ segment: InstaPlaySDK.MediaSegment) -> Swift.Void)? = nil) -> InstaPlaySDK.MediaPlaylist
+  @discardableResult
+  open func parseMediaPlaylistFromURL(_ url: Foundation.URL, mediaPlaylist: InstaPlaySDK.MediaPlaylist = MediaPlaylist(), onMediaSegment: ((_ segment: InstaPlaySDK.MediaSegment) -> Swift.Void)? = nil) -> InstaPlaySDK.MediaPlaylist
+  open func parse(_ url: Foundation.URL, onMediaPlaylist: ((_ playlist: InstaPlaySDK.MediaPlaylist) -> Swift.Void)? = nil, onMediaSegment: ((_ segment: InstaPlaySDK.MediaSegment) -> Swift.Void)? = nil) -> InstaPlaySDK.MasterPlaylist
+  @objc deinit
+}
+public protocol HttpServerIODelegate : AnyObject {
+  func socketConnectionReceived(_ socket: InstaPlaySDK.Socket)
+}
+@_hasMissingDesignatedInitializers open class HttpServerIO {
+  weak public var delegate: InstaPlaySDK.HttpServerIODelegate?
+  public enum HttpServerIOState : Swift.Int32 {
+    case starting
+    case running
+    case stopping
+    case stopped
+    public init?(rawValue: Swift.Int32)
+    public typealias RawValue = Swift.Int32
+    public var rawValue: Swift.Int32 {
+      get
+    }
+  }
+  public var state: InstaPlaySDK.HttpServerIO.HttpServerIOState {
+    get
+  }
+  public var operating: Swift.Bool {
+    get
+  }
+  public var listenAddressIPv4: Swift.String?
+  public var listenAddressIPv6: Swift.String?
+  public func port() throws -> Swift.Int
+  public func isIPv4() throws -> Swift.Bool
+  @objc deinit
+  @available(macOS 10.10, *)
+  public func start(_ port: Darwin.in_port_t = 8080, forceIPv4: Swift.Bool = false, priority: Dispatch.DispatchQoS.QoSClass = DispatchQoS.QoSClass.background) throws
+  public func stop()
+  open func dispatch(_ request: InstaPlaySDK.HttpRequest) -> ([Swift.String : Swift.String], (InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+}
+public protocol Cryptor {
+  mutating func seek(to: Swift.Int) throws
+}
+extension InstaPlaySDK.Socket {
+  public class func tcpSocketForListen(_ port: Darwin.in_port_t, _ forceIPv4: Swift.Bool = false, _ maxPendingConnection: Swift.Int32 = SOMAXCONN, _ listenAddress: Swift.String? = nil) throws -> InstaPlaySDK.Socket
+  public func acceptClientSocket() throws -> InstaPlaySDK.Socket
+}
+@_hasMissingDesignatedInitializers final public class Checksum {
+  @objc deinit
+}
+extension InstaPlaySDK.Checksum {
+  public static func crc32(_ message: Swift.Array<Swift.UInt8>, seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.UInt32
+  public static func crc32c(_ message: Swift.Array<Swift.UInt8>, seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.UInt32
+  public static func crc16(_ message: Swift.Array<Swift.UInt8>, seed: Swift.UInt16? = nil) -> Swift.UInt16
+}
+@_inheritsConvenienceInitializers open class HttpServer : InstaPlaySDK.HttpServerIO {
+  public static let VERSION: Swift.String
+  public init()
+  public var DELETE: InstaPlaySDK.HttpServer.MethodRoute, PATCH: InstaPlaySDK.HttpServer.MethodRoute, HEAD: InstaPlaySDK.HttpServer.MethodRoute, POST: InstaPlaySDK.HttpServer.MethodRoute, GET: InstaPlaySDK.HttpServer.MethodRoute, PUT: InstaPlaySDK.HttpServer.MethodRoute
+  public var delete: InstaPlaySDK.HttpServer.MethodRoute, patch: InstaPlaySDK.HttpServer.MethodRoute, head: InstaPlaySDK.HttpServer.MethodRoute, post: InstaPlaySDK.HttpServer.MethodRoute, get: InstaPlaySDK.HttpServer.MethodRoute, put: InstaPlaySDK.HttpServer.MethodRoute
+  public subscript(path: Swift.String) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)? {
+    get
+    set
+  }
+  public var routes: [Swift.String] {
+    get
+  }
+  public var notFoundHandler: ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)?
+  public var middleware: [(InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse?]
+  override open func dispatch(_ request: InstaPlaySDK.HttpRequest) -> ([Swift.String : Swift.String], (InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)
+  public struct MethodRoute {
+    public let method: Swift.String
+    public let router: InstaPlaySDK.HttpRouter
+    public subscript(path: Swift.String) -> ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)? {
+      get
+      set
+    }
+  }
+  @objc deinit
+}
+public struct ECB : InstaPlaySDK.BlockMode {
+  public let options: InstaPlaySDK.BlockModeOption
+  public init()
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+@_hasMissingDesignatedInitializers public class Process {
+  public static var pid: Swift.Int {
+    get
+  }
+  public static var tid: Swift.UInt64 {
+    get
+  }
+  public static func watchSignals(_ callback: @escaping (Swift.Int32) -> Swift.Void)
+  @objc deinit
+}
+public struct HKDF {
+  public enum Error : Swift.Error {
+    case invalidInput
+    case derivedKeyTooLong
+    public static func == (a: InstaPlaySDK.HKDF.Error, b: InstaPlaySDK.HKDF.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public init(password: Swift.Array<Swift.UInt8>, salt: Swift.Array<Swift.UInt8>? = nil, info: Swift.Array<Swift.UInt8>? = nil, keyLength: Swift.Int? = nil, variant: InstaPlaySDK.HMAC.Variant = .sha256) throws
+  public func calculate() throws -> Swift.Array<Swift.UInt8>
+}
+open class StringBufferedReader : InstaPlaySDK.BufferedReader {
+  public init(string: Swift.String)
+  open func close()
+  open func readLine() -> Swift.String?
+  @objc deinit
+}
+public protocol BufferedReader {
+  func close()
+  func readLine() -> Swift.String?
+}
+public enum InstaAds {
+  case VMAP_Ad(adURL: Swift.String)
+  case VAST_Ads(vastADs: InstaPlaySDK.InstaVASTAdManager)
+  case DAI_LiveStreamAds(assetKey: Swift.String)
+  case DAI_VODAds(contentSourceID: Swift.String, videoID: Swift.String)
+}
+extension Swift.String {
+  public var bytes: Swift.Array<Swift.UInt8> {
+    get
+  }
+  public func md5() -> Swift.String
+  public func sha1() -> Swift.String
+  public func sha224() -> Swift.String
+  public func sha256() -> Swift.String
+  public func sha384() -> Swift.String
+  public func sha512() -> Swift.String
+  public func sha3(_ variant: InstaPlaySDK.SHA3.Variant) -> Swift.String
+  public func crc32(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.String
+  public func crc32c(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.String
+  public func crc16(seed: Swift.UInt16? = nil) -> Swift.String
+  public func encrypt(cipher: InstaPlaySDK.Cipher) throws -> Swift.String
+  public func encryptToBase64(cipher: InstaPlaySDK.Cipher) throws -> Swift.String?
+  public func authenticate<A>(with authenticator: A) throws -> Swift.String where A : InstaPlaySDK.Authenticator
+}
+public enum CipherError : Swift.Error {
+  case encrypt
+  case decrypt
+  public static func == (a: InstaPlaySDK.CipherError, b: InstaPlaySDK.CipherError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol Cipher : AnyObject {
+  var keySize: Swift.Int { get }
+  func encrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  func encrypt(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  func decrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  func decrypt(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+extension InstaPlaySDK.Cipher {
+  public func encrypt(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  public func decrypt(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+public struct CBC : InstaPlaySDK.BlockMode {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    public static func == (a: InstaPlaySDK.CBC.Error, b: InstaPlaySDK.CBC.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public init(iv: Swift.Array<Swift.UInt8>)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+extension InstaPlaySDK.Socket {
+  public func writeFile(_ file: Swift.String.File) throws
+}
+open class InstaMasterPlaylist {
+  public init()
+  public init(_ url: Foundation.URL, basePath: Swift.String)
+  open func addInputPlaylist(inputM3U8: [Swift.String])
+  open func addVideoTrack(_ track: InstaPlaySDK.VideoTrack)
+  open func addAudioTrack(_ track: InstaPlaySDK.AudioTrack)
+  open func addCaptionTrack(_ track: InstaPlaySDK.CaptionTrack)
+  open func getVideoTracks(_ filterQuality: [Swift.Int]) -> [InstaPlaySDK.VideoTrack]
+  open func getAudioTracks(_ groupID: Swift.String = "all") -> [InstaPlaySDK.AudioTrack]
+  open func getCaptionTracks(_ groupID: Swift.String = "all") -> [InstaPlaySDK.CaptionTrack]
+  open func getM3U8Playlist(_ videoTrack: InstaPlaySDK.VideoTrack, defaultAudioTrackName: Swift.String = "default", defaultCaptionTrackName: Swift.String = "default") -> Swift.String
+  open func getM3U8Playlist(_ videoBitrate: Swift.Int, defaultAudioTrackName: Swift.String = "default", defaultCaptionTrackName: Swift.String = "default") -> Swift.String
+  @objc deinit
+}
+open class VideoTrack {
+  public init(bitrate: Swift.Int, width: Swift.Int, height: Swift.Int, codecs: Swift.String, programID: Swift.String, audioGroupID: Swift.String, subTitlesGroupID: Swift.String, playlistString: Swift.String, path: Swift.String, basePath: Swift.String)
+  open func addAudioTrack(track: InstaPlaySDK.AudioTrack)
+  open func addCaptionTrack(track: InstaPlaySDK.CaptionTrack)
+  @objc deinit
+}
+open class AudioTrack {
+  public init(language: Swift.String, name: Swift.String, groupID: Swift.String, path: Swift.String, basePath: Swift.String, playlistString: Swift.String, defaultString: Swift.String, forced: Swift.String, autoSelect: Swift.String)
+  @objc deinit
+}
+open class CaptionTrack {
+  public init(language: Swift.String, name: Swift.String, groupID: Swift.String, path: Swift.String, basePath: Swift.String, playlistString: Swift.String, defaultString: Swift.String, forced: Swift.String, autoSelect: Swift.String)
+  @objc deinit
+}
+open class M3U8Parser {
+  public init()
+  open func parse(_ url: Foundation.URL) -> InstaPlaySDK.InstaMasterPlaylist
+  open func parse(_ url: Foundation.URL, playListString: Swift.String) -> InstaPlaySDK.InstaMasterPlaylist
+  @objc deinit
+}
+final public class SHA2 {
+  public enum Variant : Swift.RawRepresentable {
+    case sha224, sha256, sha384, sha512
+    public var digestLength: Swift.Int {
+      get
+    }
+    public var blockSize: Swift.Int {
+      get
+    }
+    public typealias RawValue = Swift.Int
+    public var rawValue: InstaPlaySDK.SHA2.Variant.RawValue {
+      get
+    }
+    public init?(rawValue: InstaPlaySDK.SHA2.Variant.RawValue)
+  }
+  public init(variant: InstaPlaySDK.SHA2.Variant)
+  final public func calculate(for bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+extension InstaPlaySDK.SHA2 : InstaPlaySDK.Updatable {
+  final public func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class ConstraintMakerEditable : InstaPlaySDK.ConstraintMakerPriortizable {
+  @discardableResult
+  public func multipliedBy(_ amount: InstaPlaySDK.ConstraintMultiplierTarget) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func dividedBy(_ amount: InstaPlaySDK.ConstraintMultiplierTarget) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func offset(_ amount: InstaPlaySDK.ConstraintOffsetTarget) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func inset(_ amount: InstaPlaySDK.ConstraintInsetTarget) -> InstaPlaySDK.ConstraintMakerEditable
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class ConstraintMaker {
+  public var left: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var top: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var bottom: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var right: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var leading: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var trailing: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var width: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var height: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var centerX: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var centerY: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var baseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var lastBaseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  public var firstBaseline: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leftMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var rightMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var topMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var bottomMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var leadingMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var trailingMargin: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerXWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerYWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var edges: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var size: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  public var center: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var margins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @available(iOS 8.0, *)
+  public var centerWithinMargins: InstaPlaySDK.ConstraintMakerExtendable {
+    get
+  }
+  @objc deinit
+}
+public typealias ConstraintView = UIKit.UIView
+@_hasMissingDesignatedInitializers final public class Constraint {
+  final public var layoutConstraints: [InstaPlaySDK.LayoutConstraint]
+  final public var isActive: Swift.Bool {
+    get
+    set
+  }
+  final public func install()
+  final public func uninstall()
+  final public func activate()
+  final public func deactivate()
+  @discardableResult
+  final public func update(offset: InstaPlaySDK.ConstraintOffsetTarget) -> InstaPlaySDK.Constraint
+  @discardableResult
+  final public func update(inset: InstaPlaySDK.ConstraintInsetTarget) -> InstaPlaySDK.Constraint
+  @discardableResult
+  final public func update(priority: InstaPlaySDK.ConstraintPriorityTarget) -> InstaPlaySDK.Constraint
+  @discardableResult
+  final public func update(priority: InstaPlaySDK.ConstraintPriority) -> InstaPlaySDK.Constraint
+  final public func updateOffset(amount: InstaPlaySDK.ConstraintOffsetTarget)
+  final public func updateInsets(amount: InstaPlaySDK.ConstraintInsetTarget)
+  final public func updatePriority(amount: InstaPlaySDK.ConstraintPriorityTarget)
+  final public func updatePriorityRequired()
+  final public func updatePriorityHigh()
+  final public func updatePriorityMedium()
+  final public func updatePriorityLow()
+  @objc deinit
+}
+final public class Blowfish {
+  public enum Error : Swift.Error {
+    case dataPaddingRequired
+    case invalidKeyOrInitializationVector
+    case invalidInitializationVector
+    case invalidBlockMode
+    public static func == (a: InstaPlaySDK.Blowfish.Error, b: InstaPlaySDK.Blowfish.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public static let blockSize: Swift.Int
+  final public let keySize: Swift.Int
+  public init(key: Swift.Array<Swift.UInt8>, blockMode: InstaPlaySDK.BlockMode = CBC(iv: Array<UInt8>(repeating: 0, count: Blowfish.blockSize)), padding: InstaPlaySDK.Padding) throws
+  @objc deinit
+}
+extension InstaPlaySDK.Blowfish : InstaPlaySDK.Cipher {
+  final public func encrypt<C>(_ bytes: C) throws -> Swift.Array<Swift.UInt8> where C : Swift.Collection, C.Element == Swift.UInt8, C.Index == Swift.Int
+  final public func decrypt<C>(_ bytes: C) throws -> Swift.Array<Swift.UInt8> where C : Swift.Collection, C.Element == Swift.UInt8, C.Index == Swift.Int
+}
+extension Swift.Array {
+  public init(reserveCapacity: Swift.Int)
+}
+extension Swift.Array where Element == Swift.UInt8 {
+  public init(hex: Swift.String)
+  public func toHexString() -> Swift.String
+}
+extension Swift.Array where Element == Swift.UInt8 {
+  @available(*, deprecated)
+  public func chunks(size chunksize: Swift.Int) -> Swift.Array<Swift.Array<Element>>
+  public func md5() -> [Element]
+  public func sha1() -> [Element]
+  public func sha224() -> [Element]
+  public func sha256() -> [Element]
+  public func sha384() -> [Element]
+  public func sha512() -> [Element]
+  public func sha2(_ variant: InstaPlaySDK.SHA2.Variant) -> [Element]
+  public func sha3(_ variant: InstaPlaySDK.SHA3.Variant) -> [Element]
+  public func crc32(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.UInt32
+  public func crc32c(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Swift.UInt32
+  public func crc16(seed: Swift.UInt16? = nil) -> Swift.UInt16
+  public func encrypt(cipher: InstaPlaySDK.Cipher) throws -> [Element]
+  public func decrypt(cipher: InstaPlaySDK.Cipher) throws -> [Element]
+  public func authenticate<A>(with authenticator: A) throws -> [Element] where A : InstaPlaySDK.Authenticator
+}
+@_hasMissingDesignatedInitializers final public class ConstraintItem {
+  @objc deinit
+}
+public func == (lhs: InstaPlaySDK.ConstraintItem, rhs: InstaPlaySDK.ConstraintItem) -> Swift.Bool
+public enum InstaAdType {
+  case preroll
+  case midroll
+  case postroll
+  public static func == (a: InstaPlaySDK.InstaAdType, b: InstaPlaySDK.InstaAdType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum InstaAdState {
+  case ready
+  case loaded
+  case failed
+  case started
+  case completed
+  public static func == (a: InstaPlaySDK.InstaAdState, b: InstaPlaySDK.InstaAdState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class InstaVASTAd {
+  public init(url: Swift.String, type: InstaPlaySDK.InstaAdType, position: Swift.Double = 0)
+  public class func createMidrollList(url: Swift.String, midroll_position: [Swift.Double]) -> [InstaPlaySDK.InstaVASTAd]?
+  @objc deinit
+}
+public typealias CipherOperationOnBlock = (_ block: Swift.ArraySlice<Swift.UInt8>) -> Swift.Array<Swift.UInt8>?
+public protocol BlockMode {
+  var options: InstaPlaySDK.BlockModeOption { get }
+  func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor(unsafe) public class LayoutConstraint : UIKit.NSLayoutConstraint {
+  @_Concurrency.MainActor(unsafe) public var label: Swift.String? {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public init()
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers public class InstaPlayDownloader : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  @objc deinit
+}
+public class CBCMAC : InstaPlaySDK.Authenticator {
+  public enum Error : Swift.Error {
+    case wrongKeyLength
+    public static func == (a: InstaPlaySDK.CBCMAC.Error, b: InstaPlaySDK.CBCMAC.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public init(key: Swift.Array<Swift.UInt8>) throws
+  public func authenticate(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+open class InstaPlayMediaItems {
+  public init(title: Swift.String, resource: [InstaPlaySDK.InstaPlayMultiQualityProtocol], cover: Swift.String = "")
+  @objc deinit
+}
+open class InstaPlayMediaItem : InstaPlaySDK.InstaPlayMultiQualityProtocol {
+  @objc open var playURL: Foundation.URL
+  @objc open var qualityName: Swift.String
+  @objc open var vwidth: Swift.Int
+  @objc open var vheight: Swift.Int
+  public init(url: Foundation.URL, qualityName: Swift.String, vheight: Swift.Int, vwidth: Swift.Int)
+  @objc deinit
+}
+extension UIKit.UIView {
+  @_Concurrency.MainActor(unsafe) public var snp_left: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_top: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_right: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_bottom: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_leading: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_trailing: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_width: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_height: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_centerX: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_centerY: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_baseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  @_Concurrency.MainActor(unsafe) public var snp_lastBaseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, macOS 10.11, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_firstBaseline: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_leftMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_topMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_rightMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_bottomMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_leadingMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_trailingMargin: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_centerXWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_centerYWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_edges: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_size: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public var snp_center: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_margins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @available(iOS 8.0, *)
+  @available(iOS, deprecated: 3.0, message: "Use newer snp.* syntax.")
+  @_Concurrency.MainActor(unsafe) public var snp_centerWithinMargins: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) public func snp_prepareConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void) -> [InstaPlaySDK.Constraint]
+  @_Concurrency.MainActor(unsafe) public func snp_makeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  @_Concurrency.MainActor(unsafe) public func snp_remakeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  @_Concurrency.MainActor(unsafe) public func snp_updateConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  @_Concurrency.MainActor(unsafe) public func snp_removeConstraints()
+  @_Concurrency.MainActor(unsafe) public var snp: InstaPlaySDK.ConstraintViewDSL {
+    get
+  }
+}
+@available(iOS 8.0, *)
+public typealias ConstraintLayoutSupport = UIKit.UILayoutSupport
+public let InstaPlayConf: InstaPlaySDK.InstaPlayManager
+public enum InstaPlayTopBarShowCase : Swift.Int {
+  case always
+  case horizantalOnly
+  case none
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public enum InstaPlaySortOrder : Swift.Int {
+  case input
+  case ascending
+  case descending
+  case alphabetical
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public enum InstaPlayVideoTrackDisplayText : Swift.Int {
+  case bitrate
+  case width
+  case height
+  case name
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers open class InstaPlayManager {
+  public static let shared: InstaPlaySDK.InstaPlayManager
+  open var tintColor: UIKit.UIColor
+  open var loaderType: InstaPlaySDK.NVActivityIndicatorType
+  open var shouldAutoPlay: Swift.Bool
+  open var topBarShowInCase: InstaPlaySDK.InstaPlayTopBarShowCase
+  open var showBackButton: Swift.Bool
+  open var showTitle: Swift.Bool
+  open var hasRemoteControl: Swift.Bool
+  open var videoTrackDisplayText: InstaPlaySDK.InstaPlayVideoTrackDisplayText
+  open var videoTracksSortOrder: InstaPlaySDK.InstaPlaySortOrder
+  open var audioTracksSortOrder: InstaPlaySDK.InstaPlaySortOrder
+  open var captionTracksSortOrder: InstaPlaySDK.InstaPlaySortOrder
+  open var filteredQualities: [Swift.String]
+  open var disableDefaultVerticalSwipeGestures: Swift.Bool
+  open var disableDefaultHorizontalSwipeGestures: Swift.Bool
+  open var enableAutoPauseWhenHeadphoneIsDisconnected: Swift.Bool
+  open var disableAdsOnVideoReplay: Swift.Bool
+  open var skipAdsOnSeek: Swift.Bool
+  open var placeHolderForInfinity: Swift.String?
+  open var hideTotalDurationLabelForInfinity: Swift.Bool
+  open var hideAudioTrackButton: Swift.Bool
+  open var hideCaptionTrackButton: Swift.Bool
+  open var enableAdPlayPauseOnTapEvent: Swift.Bool
+  open var slowAndMirror: Swift.Bool
+  open var showScaleChangeButton: Swift.Bool
+  open var disableDefaultErrorMessageHandler: Swift.Bool
+  open var adPlayButtonImageName: Swift.String
+  open var preferredBufferDuration: Swift.Double
+  open var allowLog: Swift.Bool
+  @objc deinit
+}
+final public class Rabbit {
+  public enum Error : Swift.Error {
+    case invalidKeyOrInitializationVector
+    public static func == (a: InstaPlaySDK.Rabbit.Error, b: InstaPlaySDK.Rabbit.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public static let ivSize: Swift.Int
+  public static let keySize: Swift.Int
+  public static let blockSize: Swift.Int
+  final public var keySize: Swift.Int {
+    get
+  }
+  convenience public init(key: Swift.Array<Swift.UInt8>) throws
+  public init(key: Swift.Array<Swift.UInt8>, iv: Swift.Array<Swift.UInt8>?) throws
+  @objc deinit
+}
+extension InstaPlaySDK.Rabbit : InstaPlaySDK.Cipher {
+  final public func encrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  final public func decrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+open class HttpRouter {
+  public init()
+  public func routes() -> [Swift.String]
+  public func register(_ method: Swift.String?, path: Swift.String, handler: ((InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)?)
+  public func route(_ method: Swift.String?, path: Swift.String) -> ([Swift.String : Swift.String], (InstaPlaySDK.HttpRequest) -> InstaPlaySDK.HttpResponse)?
+  @objc deinit
+}
+public struct BlockModeOption : Swift.OptionSet {
+  public let rawValue: Swift.Int
+  public init(rawValue: Swift.Int)
+  public typealias ArrayLiteralElement = InstaPlaySDK.BlockModeOption
+  public typealias Element = InstaPlaySDK.BlockModeOption
+  public typealias RawValue = Swift.Int
+}
+@_inheritsConvenienceInitializers final public class CMAC : InstaPlaySDK.CBCMAC {
+  override public init(key: Swift.Array<Swift.UInt8>) throws
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor(unsafe) open class TimeSlider : UIKit.UISlider {
+  @_Concurrency.MainActor(unsafe) @objc override dynamic open func trackRect(forBounds bounds: CoreFoundation.CGRect) -> CoreFoundation.CGRect
+  @_Concurrency.MainActor(unsafe) @objc override dynamic open func thumbRect(forBounds bounds: CoreFoundation.CGRect, trackRect rect: CoreFoundation.CGRect, value: Swift.Float) -> CoreFoundation.CGRect
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder: Foundation.NSCoder)
+  @objc deinit
+}
+public enum Bit : Swift.Int {
+  case zero
+  case one
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public typealias ConstraintInterfaceLayoutDirection = UIKit.UIUserInterfaceLayoutDirection
+public struct ConstraintConfig {
+  public static var interfaceLayoutDirection: InstaPlaySDK.ConstraintInterfaceLayoutDirection
+}
+final public class ActivityData {
+  public init(size: CoreFoundation.CGSize? = nil, message: Swift.String? = nil, messageFont: UIKit.UIFont? = nil, messageSpacing: CoreFoundation.CGFloat? = nil, type: InstaPlaySDK.NVActivityIndicatorType? = nil, color: UIKit.UIColor? = nil, padding: CoreFoundation.CGFloat? = nil, displayTimeThreshold: Swift.Int? = nil, minimumDisplayTime: Swift.Int? = nil, backgroundColor: UIKit.UIColor? = nil, textColor: UIKit.UIColor? = nil)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class NVActivityIndicatorPresenter {
+  public static let sharedInstance: InstaPlaySDK.NVActivityIndicatorPresenter
+  final public var isAnimating: Swift.Bool {
+    get
+  }
+  final public func startAnimating(_ data: InstaPlaySDK.ActivityData, _ fadeInAnimation: InstaPlaySDK.FadeInAnimation? = nil)
+  final public func stopAnimating(_ fadeOutAnimation: InstaPlaySDK.FadeOutAnimation? = nil)
+  final public func setMessage(_ message: Swift.String?)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class ConstraintMakerRelatable {
+  @discardableResult
+  public func equalTo(_ other: InstaPlaySDK.ConstraintRelatableTarget, _ file: Swift.String = #file, _ line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func equalToSuperview(_ file: Swift.String = #file, _ line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func lessThanOrEqualTo(_ other: InstaPlaySDK.ConstraintRelatableTarget, _ file: Swift.String = #file, _ line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func lessThanOrEqualToSuperview(_ file: Swift.String = #file, _ line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func greaterThanOrEqualTo(_ other: InstaPlaySDK.ConstraintRelatableTarget, _ file: Swift.String = #file, line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @discardableResult
+  public func greaterThanOrEqualToSuperview(_ file: Swift.String = #file, line: Swift.UInt = #line) -> InstaPlaySDK.ConstraintMakerEditable
+  @objc deinit
+}
+extension InstaPlaySDK.LayoutConstraint {
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+}
+public protocol CipherModeWorker {
+  var cipherOperation: InstaPlaySDK.CipherOperationOnBlock { get }
+  var additionalBufferSize: Swift.Int { get }
+  mutating func encrypt(block plaintext: Swift.ArraySlice<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  mutating func decrypt(block ciphertext: Swift.ArraySlice<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+}
+public protocol BlockModeWorker : InstaPlaySDK.CipherModeWorker {
+  var blockSize: Swift.Int { get }
+}
+public protocol CounterModeWorker : InstaPlaySDK.CipherModeWorker {
+  associatedtype Counter
+  var counter: Self.Counter { get set }
+}
+public protocol SeekableModeWorker : InstaPlaySDK.CipherModeWorker {
+  mutating func seek(to position: Swift.Int) throws
+}
+public protocol StreamModeWorker : InstaPlaySDK.CipherModeWorker {
+}
+public protocol FinalizingEncryptModeWorker : InstaPlaySDK.CipherModeWorker {
+  mutating func finalize(encrypt ciphertext: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.ArraySlice<Swift.UInt8>
+}
+public protocol FinalizingDecryptModeWorker : InstaPlaySDK.CipherModeWorker {
+  @discardableResult
+  mutating func willDecryptLast(bytes ciphertext: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.ArraySlice<Swift.UInt8>
+  mutating func didDecryptLast(bytes plaintext: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.ArraySlice<Swift.UInt8>
+  mutating func finalize(decrypt plaintext: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.ArraySlice<Swift.UInt8>
+}
+extension Foundation.URL {
+  @available(iOS 4.0, *)
+  public func URLByReplacingLastPathComponent(_ pathComponent: Swift.String) -> Foundation.URL?
+}
+@available(iOS 8.0, *)
+extension UIKit.UILayoutSupport {
+  @_Concurrency.MainActor(unsafe) public var snp: InstaPlaySDK.ConstraintLayoutSupportDSL {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers final public class AEADChaCha20Poly1305 : InstaPlaySDK.AEAD {
+  public static let kLen: Swift.Int
+  public static var ivRange: Swift.Range<Swift.Int>
+  public static func encrypt(_ plainText: Swift.Array<Swift.UInt8>, key: Swift.Array<Swift.UInt8>, iv: Swift.Array<Swift.UInt8>, authenticationHeader: Swift.Array<Swift.UInt8>) throws -> (cipherText: Swift.Array<Swift.UInt8>, authenticationTag: Swift.Array<Swift.UInt8>)
+  public static func decrypt(_ cipherText: Swift.Array<Swift.UInt8>, key: Swift.Array<Swift.UInt8>, iv: Swift.Array<Swift.UInt8>, authenticationHeader: Swift.Array<Swift.UInt8>, authenticationTag: Swift.Array<Swift.UInt8>) throws -> (plainText: Swift.Array<Swift.UInt8>, success: Swift.Bool)
+  @objc deinit
+}
+extension Foundation.NSURL {
+  public func mimeType() -> Swift.String
+}
+extension Foundation.NSString {
+  public func mimeType() -> Swift.String
+}
+extension Swift.String {
+  public func mimeType() -> Swift.String
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class ConstraintMakerPriortizable : InstaPlaySDK.ConstraintMakerFinalizable {
+  @discardableResult
+  public func priority(_ amount: InstaPlaySDK.ConstraintPriority) -> InstaPlaySDK.ConstraintMakerFinalizable
+  @discardableResult
+  public func priority(_ amount: InstaPlaySDK.ConstraintPriorityTarget) -> InstaPlaySDK.ConstraintMakerFinalizable
+  @discardableResult
+  public func priorityRequired() -> InstaPlaySDK.ConstraintMakerFinalizable
+  @discardableResult
+  public func priorityHigh() -> InstaPlaySDK.ConstraintMakerFinalizable
+  @discardableResult
+  public func priorityMedium() -> InstaPlaySDK.ConstraintMakerFinalizable
+  @discardableResult
+  public func priorityLow() -> InstaPlaySDK.ConstraintMakerFinalizable
+  @objc deinit
+}
+public struct CTR {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    public static func == (a: InstaPlaySDK.CTR.Error, b: InstaPlaySDK.CTR.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public init(iv: Swift.Array<Swift.UInt8>, counter: Swift.Int = 0)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+final public class SHA1 {
+  public init()
+  final public func calculate(for bytes: Swift.Array<Swift.UInt8>) -> Swift.Array<Swift.UInt8>
+  @objc deinit
+}
+extension InstaPlaySDK.SHA1 : InstaPlaySDK.Updatable {
+  @discardableResult
+  final public func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+}
+public class InstaVASTAdManager {
+  public init(prerollAd: InstaPlaySDK.InstaVASTAd?, midrollAds: [InstaPlaySDK.InstaVASTAd]?, postroll: InstaPlaySDK.InstaVASTAd?)
+  public func setVideoTotalDuration(duration: Swift.Double)
+  public var hasPreroll: Swift.Bool {
+    get
+  }
+  public func getPreRollAd() -> InstaPlaySDK.InstaVASTAd?
+  public func getPosteRollAd() -> InstaPlaySDK.InstaVASTAd?
+  public var hasPostrollAd: Swift.Bool {
+    get
+  }
+  public func updateVASTAd(ad: InstaPlaySDK.InstaVASTAd, state: InstaPlaySDK.InstaAdState)
+  public func getMidrollAdOnSeek(seekPosition: Swift.Double) -> InstaPlaySDK.InstaVASTAd?
+  @objc deinit
+}
+public struct PCBC : InstaPlaySDK.BlockMode {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    public static func == (a: InstaPlaySDK.PCBC.Error, b: InstaPlaySDK.PCBC.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public init(iv: Swift.Array<Swift.UInt8>)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+extension InstaPlaySDK.Rabbit {
+  convenience public init(key: Swift.String) throws
+  convenience public init(key: Swift.String, iv: Swift.String) throws
+}
+@available(iOS 8.0, *)
+public struct ConstraintLayoutSupportDSL : InstaPlaySDK.ConstraintDSL {
+  public var target: Swift.AnyObject? {
+    get
+  }
+  public var top: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var bottom: InstaPlaySDK.ConstraintItem {
+    get
+  }
+  public var height: InstaPlaySDK.ConstraintItem {
+    get
+  }
+}
+public struct OFB : InstaPlaySDK.BlockMode {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    public static func == (a: InstaPlaySDK.OFB.Error, b: InstaPlaySDK.OFB.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public init(iv: Swift.Array<Swift.UInt8>)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+public struct ConstraintViewDSL : InstaPlaySDK.ConstraintAttributesDSL {
+  @discardableResult
+  public func prepareConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void) -> [InstaPlaySDK.Constraint]
+  public func makeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func remakeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func updateConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func removeConstraints()
+  public var contentHuggingHorizontalPriority: Swift.Float {
+    get
+    set
+  }
+  public var contentHuggingVerticalPriority: Swift.Float {
+    get
+    set
+  }
+  public var contentCompressionResistanceHorizontalPriority: Swift.Float {
+    get
+    set
+  }
+  public var contentCompressionResistanceVerticalPriority: Swift.Float {
+    get
+    set
+  }
+  public var target: Swift.AnyObject? {
+    get
+  }
+}
+open class MasterPlaylist {
+  open var path: Swift.String?
+  public init()
+  open func addPlaylist(_ playlist: InstaPlaySDK.MediaPlaylist)
+  open func getPlaylist(_ index: Swift.Int) -> InstaPlaySDK.MediaPlaylist?
+  open func getPlaylistCount() -> Swift.Int
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class InstaPlayDowloaderFileManager {
+  public class func getDownloadDirectory() -> Foundation.URL
+  public class func decrypt(data: Foundation.Data) -> Foundation.Data?
+  public class func encrypt(data: Foundation.Data) -> Foundation.Data?
+  open class func getFreeDiskspace() -> Swift.Int64?
+  @objc deinit
+}
+public class GuidelineBuilder {
+  public var titleFont: UIKit.UIFont
+  public var titleColor: UIKit.UIColor
+  public var subTitleFont: UIKit.UIFont
+  public var subTitleColor: UIKit.UIColor
+  public var sideIndicatorColor: UIKit.UIColor
+  public var sideIndicatorWidth: CoreFoundation.CGFloat
+  public var title: Swift.String
+  public var subtitle: Swift.String
+  public init(titleFont: UIKit.UIFont, titleColor: UIKit.UIColor, subTitleFont: UIKit.UIFont, subTitleColor: UIKit.UIColor, sideIndicatorColor: UIKit.UIColor, sideIndicatorWidth: CoreFoundation.CGFloat, title: Swift.String, subtitle: Swift.String)
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @_Concurrency.MainActor(unsafe) public class GuidelineView : UIKit.UIView {
+  @_Concurrency.MainActor(unsafe) public static var scaleMultiplier: CoreFoundation.CGFloat
+  @_Concurrency.MainActor(unsafe) public static var guidelineAnimationInterval: Swift.Double
+  @_Concurrency.MainActor(unsafe) public static var guidelineAnimationShowInterval: Swift.Double
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  @_Concurrency.MainActor(unsafe) public func setupUI(builder: InstaPlaySDK.GuidelineBuilder)
+  @_Concurrency.MainActor(unsafe) public func updateUI(isFullScreen: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) public func show(isFromReadyToPlay: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) public func hide()
+  @objc deinit
+}
+extension Swift.String {
+  public func unquote() -> Swift.String
+}
+extension Swift.Unicode.Scalar {
+  public func asWhitespace() -> Swift.UInt8?
+}
+public protocol InstaPlayDownloaderTaskQueueDelegate {
+  func taskCompleted(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+  func taskProgressChanged(task: InstaPlaySDK.InstaPlayPLDownloadTask, progress: Swift.Float)
+  func taskError(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+  func taskPaused(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+  func taskStarted(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+  func taskAddedOrUpdated(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+  func taskDeleted(task: InstaPlaySDK.InstaPlayPLDownloadTask)
+}
+public enum InstaPlayDownloaderTaskQueueErrors {
+  case Cannot_Download_File
+  case Already_Been_Downloaded
+  case Is_Already_In_Queue
+  case Invalid_URL
+  case Invalid_ID
+  public static func == (a: InstaPlaySDK.InstaPlayDownloaderTaskQueueErrors, b: InstaPlaySDK.InstaPlayDownloaderTaskQueueErrors) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class InstaPlayDownloaderTaskQueue {
+  public static let sharedInstance: InstaPlaySDK.InstaPlayDownloaderTaskQueue
+  public var downloadDelegate: InstaPlaySDK.InstaPlayDownloaderTaskQueueDelegate?
+  public func InitDownloaderTaskQueue()
+  public func setupDownloader(enckey: Swift.String)
+  public func addToQueue(id: Swift.String, downloadURL: Swift.String) -> InstaPlaySDK.InstaPlayDownloaderTaskQueueErrors?
+  public func getAllTasks() -> [InstaPlaySDK.InstaPlayPLDownloadTask]?
+  public func retryTaskWith(id: Swift.String)
+  public func removeTasksFromQueue(id: Swift.String) -> Swift.Bool
+  public func removeCompletedDownloadedFiles(id: Swift.String)
+  public func pauseAllTasks()
+  public func resumeAllTasks()
+  public func isAllDownloadsPaused() -> Swift.Bool
+  public func hasOfflineContentAlreadyBeenDownloaded(id: Swift.String) -> Swift.Bool
+  @objc deinit
+}
+public enum SerializationError : Swift.Error {
+  case invalidObject
+  case notSupported
+  public static func == (a: InstaPlaySDK.SerializationError, b: InstaPlaySDK.SerializationError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol HttpResponseBodyWriter {
+  func write(_ file: Swift.String.File) throws
+  func write(_ data: [Swift.UInt8]) throws
+  func write(_ data: Swift.ArraySlice<Swift.UInt8>) throws
+  func write(_ data: Foundation.NSData) throws
+  func write(_ data: Foundation.Data) throws
+}
+public enum HttpResponseBody {
+  case json(Any)
+  case html(Swift.String)
+  case htmlBody(Swift.String)
+  case text(Swift.String)
+  case data(Foundation.Data, contentType: Swift.String? = nil)
+  case custom(Any, (Any) throws -> Swift.String)
+}
+public enum HttpResponse {
+  case switchProtocols([Swift.String : Swift.String], (InstaPlaySDK.Socket) -> Swift.Void)
+  case ok(InstaPlaySDK.HttpResponseBody), created, accepted
+  case movedPermanently(Swift.String)
+  case movedTemporarily(Swift.String)
+  case badRequest(InstaPlaySDK.HttpResponseBody?), unauthorized, forbidden, notFound, notAcceptable
+  case tooManyRequests
+  case internalServerError
+  case raw(Swift.Int, Swift.String, [Swift.String : Swift.String]?, ((InstaPlaySDK.HttpResponseBodyWriter) throws -> Swift.Void)?)
+  public var statusCode: Swift.Int {
+    get
+  }
+  public var reasonPhrase: Swift.String {
+    get
+  }
+  public func headers() -> [Swift.String : Swift.String]
+}
+@available(iOS 9.0, macOS 10.11, *)
+public struct ConstraintLayoutGuideDSL : InstaPlaySDK.ConstraintAttributesDSL {
+  @discardableResult
+  public func prepareConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void) -> [InstaPlaySDK.Constraint]
+  public func makeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func remakeConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func updateConstraints(_ closure: (_ make: InstaPlaySDK.ConstraintMaker) -> Swift.Void)
+  public func removeConstraints()
+  public var target: Swift.AnyObject? {
+    get
+  }
+}
+public enum NVActivityIndicatorType : Swift.CaseIterable {
+  case blank
+  case ballPulse
+  case ballGridPulse
+  case ballClipRotate
+  case squareSpin
+  case ballClipRotatePulse
+  case ballClipRotateMultiple
+  case ballPulseRise
+  case ballRotate
+  case cubeTransition
+  case ballZigZag
+  case ballZigZagDeflect
+  case ballTrianglePath
+  case ballScale
+  case lineScale
+  case lineScaleParty
+  case ballScaleMultiple
+  case ballPulseSync
+  case ballBeat
+  case ballDoubleBounce
+  case lineScalePulseOut
+  case lineScalePulseOutRapid
+  case ballScaleRipple
+  case ballScaleRippleMultiple
+  case ballSpinFadeLoader
+  case lineSpinFadeLoader
+  case triangleSkewSpin
+  case pacman
+  case ballGridBeat
+  case semiCircleSpin
+  case ballRotateChase
+  case orbit
+  case audioEqualizer
+  case circleStrokeSpin
+  public static func == (a: InstaPlaySDK.NVActivityIndicatorType, b: InstaPlaySDK.NVActivityIndicatorType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public typealias AllCases = [InstaPlaySDK.NVActivityIndicatorType]
+  public static var allCases: [InstaPlaySDK.NVActivityIndicatorType] {
+    get
+  }
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public typealias FadeInAnimation = (UIKit.UIView) -> Swift.Void
+public typealias FadeOutAnimation = (UIKit.UIView, @escaping () -> Swift.Void) -> Swift.Void
+@objc @_Concurrency.MainActor(unsafe) final public class NVActivityIndicatorView : UIKit.UIView {
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_TYPE: InstaPlaySDK.NVActivityIndicatorType
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_COLOR: UIKit.UIColor
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_TEXT_COLOR: UIKit.UIColor
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_PADDING: CoreFoundation.CGFloat
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_SIZE: CoreFoundation.CGSize
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_DISPLAY_TIME_THRESHOLD: Swift.Int
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_MINIMUM_DISPLAY_TIME: Swift.Int
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_MESSAGE: Swift.String?
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_MESSAGE_SPACING: CoreFoundation.CGFloat
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_MESSAGE_FONT: UIKit.UIFont
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_BLOCKER_BACKGROUND_COLOR: UIKit.UIColor
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_FADE_IN_ANIMATION: (_ view: UIKit.UIView) -> Swift.Void
+  @_Concurrency.MainActor(unsafe) public static var DEFAULT_FADE_OUT_ANIMATION: (_ view: UIKit.UIView, _ complete: @escaping () -> Swift.Void) -> Swift.Void
+  @_Concurrency.MainActor(unsafe) final public var type: InstaPlaySDK.NVActivityIndicatorType
+  @objc @IBInspectable @_Concurrency.MainActor(unsafe) final public var color: UIKit.UIColor
+  @objc @IBInspectable @_Concurrency.MainActor(unsafe) final public var padding: CoreFoundation.CGFloat
+  @available(*, deprecated)
+  @_Concurrency.MainActor(unsafe) final public var animating: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) final public var isAnimating: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  @_Concurrency.MainActor(unsafe) public init(frame: CoreFoundation.CGRect, type: InstaPlaySDK.NVActivityIndicatorType? = nil, color: UIKit.UIColor? = nil, padding: CoreFoundation.CGFloat? = nil)
+  @_Concurrency.MainActor(unsafe) @objc override final public var intrinsicContentSize: CoreFoundation.CGSize {
+    @objc get
+  }
+  @_Concurrency.MainActor(unsafe) @objc override final public var bounds: CoreFoundation.CGRect {
+    @objc get
+    @objc set
+  }
+  @_Concurrency.MainActor(unsafe) final public func startAnimating()
+  @_Concurrency.MainActor(unsafe) final public func stopAnimating()
+  @objc deinit
+}
+public enum InstaPlayDownloadState {
+  case queued
+  case downloading
+  case paused
+  case completed
+  case error
+  case toBeDeleted
+  public var desc: Swift.String {
+    get
+  }
+  public static func == (a: InstaPlaySDK.InstaPlayDownloadState, b: InstaPlaySDK.InstaPlayDownloadState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum InstaPlayDownloadTaskError {
+  case InvalidURL
+  case FailedToDownloadPlaylist
+  case NoSegments
+  case ErrorDownloadingSegment
+  public static func == (a: InstaPlaySDK.InstaPlayDownloadTaskError, b: InstaPlaySDK.InstaPlayDownloadTaskError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public class InstaPlayPLDownloadTask {
+  public var id: Swift.String {
+    get
+  }
+  public var playlistURL: Foundation.URL? {
+    get
+  }
+  public var downloadState: InstaPlaySDK.InstaPlayDownloadState {
+    get
+  }
+  public var progress: Swift.Float {
+    get
+  }
+  public init(id: Swift.String, downloadURL: Swift.String)
+  public init(id: Swift.String, downloadURL: Foundation.URL)
+  public func hasCurrentSegmentBeenAlreadyDownloaded() -> Swift.Bool
+  public func getNextSegment()
+  public func hasMoreSegmentsToDownload() -> Swift.Bool
+  public func getProgress() -> Swift.Float
+  public func getSegmentURLToDownload() -> Foundation.URL
+  public func canDownload() -> Swift.Bool
+  @objc deinit
+}
+extension InstaPlaySDK.PKCS5 {
+  public struct PBKDF1 {
+    public enum Error : Swift.Error {
+      case invalidInput
+      case derivedKeyTooLong
+      public static func == (a: InstaPlaySDK.PKCS5.PBKDF1.Error, b: InstaPlaySDK.PKCS5.PBKDF1.Error) -> Swift.Bool
+      public func hash(into hasher: inout Swift.Hasher)
+      public var hashValue: Swift.Int {
+        get
+      }
+    }
+    public enum Variant {
+      case md5, sha1
+      public static func == (a: InstaPlaySDK.PKCS5.PBKDF1.Variant, b: InstaPlaySDK.PKCS5.PBKDF1.Variant) -> Swift.Bool
+      public func hash(into hasher: inout Swift.Hasher)
+      public var hashValue: Swift.Int {
+        get
+      }
+    }
+    public init(password: Swift.Array<Swift.UInt8>, salt: Swift.Array<Swift.UInt8>, variant: InstaPlaySDK.PKCS5.PBKDF1.Variant = .sha1, iterations: Swift.Int = 4096, keyLength: Swift.Int? = nil) throws
+    public func calculate() -> Swift.Array<Swift.UInt8>
+  }
+}
+final public class ChaCha20 {
+  public enum Error : Swift.Error {
+    case invalidKeyOrInitializationVector
+    case notSupported
+    public static func == (a: InstaPlaySDK.ChaCha20.Error, b: InstaPlaySDK.ChaCha20.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public static let blockSize: Swift.Int
+  final public let keySize: Swift.Int
+  public init(key: Swift.Array<Swift.UInt8>, iv nonce: Swift.Array<Swift.UInt8>) throws
+  @objc deinit
+}
+extension InstaPlaySDK.ChaCha20 : InstaPlaySDK.Cipher {
+  final public func encrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  final public func decrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+extension InstaPlaySDK.ChaCha20 {
+  public struct ChaChaEncryptor : InstaPlaySDK.Cryptor, InstaPlaySDK.Updatable {
+    public mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+    public func seek(to: Swift.Int) throws
+  }
+}
+extension InstaPlaySDK.ChaCha20 {
+  public struct ChaChaDecryptor : InstaPlaySDK.Cryptor, InstaPlaySDK.Updatable {
+    public mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = true) throws -> Swift.Array<Swift.UInt8>
+    public func seek(to: Swift.Int) throws
+  }
+}
+extension InstaPlaySDK.ChaCha20 : InstaPlaySDK.Cryptors {
+  final public func makeEncryptor() -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+  final public func makeDecryptor() -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+}
+open class MediaSegment {
+  open var duration: Swift.Float?
+  open var sequence: Swift.Int
+  open var subrangeLength: Swift.Int?
+  open var subrangeStart: Swift.Int?
+  open var title: Swift.String?
+  open var discontinuity: Swift.Bool
+  open var path: Swift.String?
+  public init()
+  open func getMediaPlaylist() -> InstaPlaySDK.MediaPlaylist?
+  @objc deinit
+}
+extension Swift.String {
+  public enum FileError : Swift.Error {
+    case error(Swift.Int32)
+  }
+  public class File {
+    public init(_ pointer: Swift.UnsafeMutablePointer<Darwin.FILE>)
+    public func close()
+    public func seek(_ offset: Swift.Int) -> Swift.Bool
+    public func read(_ data: inout [Swift.UInt8]) throws -> Swift.Int
+    public func write(_ data: [Swift.UInt8]) throws
+    public static func currentWorkingDirectory() throws -> Swift.String
+    @objc deinit
+  }
+  public static var pathSeparator: Swift.String
+  public func openNewForWriting() throws -> Swift.String.File
+  public func openForReading() throws -> Swift.String.File
+  public func openForWritingAndReading() throws -> Swift.String.File
+  public func openFileForMode(_ path: Swift.String, _ mode: Swift.String) throws -> Swift.String.File
+  public func exists() throws -> Swift.Bool
+  public func directory() throws -> Swift.Bool
+  public func files() throws -> [Swift.String]
+}
+public protocol NVActivityIndicatorViewable {
+}
+extension InstaPlaySDK.NVActivityIndicatorViewable where Self : UIKit.UIViewController {
+  public var isAnimating: Swift.Bool {
+    get
+  }
+  public func startAnimating(_ size: CoreFoundation.CGSize? = nil, message: Swift.String? = nil, messageFont: UIKit.UIFont? = nil, type: InstaPlaySDK.NVActivityIndicatorType? = nil, color: UIKit.UIColor? = nil, padding: CoreFoundation.CGFloat? = nil, displayTimeThreshold: Swift.Int? = nil, minimumDisplayTime: Swift.Int? = nil, backgroundColor: UIKit.UIColor? = nil, textColor: UIKit.UIColor? = nil, fadeInAnimation: InstaPlaySDK.FadeInAnimation? = NVActivityIndicatorView.DEFAULT_FADE_IN_ANIMATION)
+  public func stopAnimating(_ fadeOutAnimation: InstaPlaySDK.FadeOutAnimation? = NVActivityIndicatorView.DEFAULT_FADE_OUT_ANIMATION)
+}
+public protocol Cryptors : AnyObject {
+  func makeEncryptor() throws -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+  func makeDecryptor() throws -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+  static func randomIV(_ blockSize: Swift.Int) -> Swift.Array<Swift.UInt8>
+}
+extension InstaPlaySDK.Cryptors {
+  public static func randomIV(_ blockSize: Swift.Int) -> Swift.Array<Swift.UInt8>
+}
+public struct CFB : InstaPlaySDK.BlockMode {
+  public enum Error : Swift.Error {
+    case invalidInitializationVector
+    public static func == (a: InstaPlaySDK.CFB.Error, b: InstaPlaySDK.CFB.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let options: InstaPlaySDK.BlockModeOption
+  public init(iv: Swift.Array<Swift.UInt8>)
+  public func worker(blockSize: Swift.Int, cipherOperation: @escaping InstaPlaySDK.CipherOperationOnBlock) throws -> InstaPlaySDK.CipherModeWorker
+}
+public enum SocketError : Swift.Error {
+  case socketCreationFailed(Swift.String)
+  case socketSettingReUseAddrFailed(Swift.String)
+  case bindFailed(Swift.String)
+  case listenFailed(Swift.String)
+  case writeFailed(Swift.String)
+  case getPeerNameFailed(Swift.String)
+  case convertingPeerNameFailed
+  case getNameInfoFailed(Swift.String)
+  case acceptFailed(Swift.String)
+  case recvFailed(Swift.String)
+  case getSockNameFailed(Swift.String)
+}
+open class Socket : Swift.Hashable, Swift.Equatable {
+  public init(socketFileDescriptor: Swift.Int32)
+  @objc deinit
+  public func hash(into hasher: inout Swift.Hasher)
+  public func close()
+  public func port() throws -> Darwin.in_port_t
+  public func isIPv4() throws -> Swift.Bool
+  public func writeUTF8(_ string: Swift.String) throws
+  public func writeUInt8(_ data: [Swift.UInt8]) throws
+  public func writeUInt8(_ data: Swift.ArraySlice<Swift.UInt8>) throws
+  public func writeData(_ data: Foundation.NSData) throws
+  public func writeData(_ data: Foundation.Data) throws
+  open func read() throws -> Swift.UInt8
+  open func read(length: Swift.Int) throws -> [Swift.UInt8]
+  public func readLine() throws -> Swift.String
+  public func peername() throws -> Swift.String
+  public class func setNoSigPipe(_ socket: Swift.Int32)
+  public class func close(_ socket: Swift.Int32)
+  open var hashValue: Swift.Int {
+    get
+  }
+}
+public func == (socket1: InstaPlaySDK.Socket, socket2: InstaPlaySDK.Socket) -> Swift.Bool
+public protocol ConstraintConstantTarget {
+}
+extension CoreFoundation.CGPoint : InstaPlaySDK.ConstraintConstantTarget {
+}
+extension CoreFoundation.CGSize : InstaPlaySDK.ConstraintConstantTarget {
+}
+extension UIKit.UIEdgeInsets : InstaPlaySDK.ConstraintConstantTarget {
+}
+@_hasMissingDesignatedInitializers public class BlockDecryptor : InstaPlaySDK.Cryptor, InstaPlaySDK.Updatable {
+  public func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+  public func seek(to position: Swift.Int) throws
+  @objc deinit
+}
+open class FileBufferedReader : InstaPlaySDK.BufferedReader {
+  public init(path: Swift.String)
+  open func close()
+  open func readLine() -> Swift.String?
+  @objc deinit
+}
+public protocol ConstraintRelatableTarget {
+}
+extension Swift.Int : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension Swift.UInt : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension Swift.Float : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension Swift.Double : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension CoreFoundation.CGFloat : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension CoreFoundation.CGSize : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension CoreFoundation.CGPoint : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension UIKit.UIEdgeInsets : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension InstaPlaySDK.ConstraintItem : InstaPlaySDK.ConstraintRelatableTarget {
+}
+extension UIKit.UIView : InstaPlaySDK.ConstraintRelatableTarget {
+}
+@available(iOS 9.0, macOS 10.11, *)
+extension UIKit.UILayoutGuide : InstaPlaySDK.ConstraintRelatableTarget {
+}
+public class HttpParser {
+  public init()
+  public func readHttpRequest(_ socket: InstaPlaySDK.Socket) throws -> InstaPlaySDK.HttpRequest
+  @objc deinit
+}
+public protocol ConstraintOffsetTarget : InstaPlaySDK.ConstraintConstantTarget {
+}
+extension Swift.Int : InstaPlaySDK.ConstraintOffsetTarget {
+}
+extension Swift.UInt : InstaPlaySDK.ConstraintOffsetTarget {
+}
+extension Swift.Float : InstaPlaySDK.ConstraintOffsetTarget {
+}
+extension Swift.Double : InstaPlaySDK.ConstraintOffsetTarget {
+}
+extension CoreFoundation.CGFloat : InstaPlaySDK.ConstraintOffsetTarget {
+}
+public protocol ConstraintPriorityTarget {
+  var constraintPriorityTargetValue: Swift.Float { get }
+}
+extension Swift.Int : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+extension Swift.UInt : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+extension Swift.Float : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+extension Swift.Double : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+extension CoreFoundation.CGFloat : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+extension UIKit.UILayoutPriority : InstaPlaySDK.ConstraintPriorityTarget {
+  public var constraintPriorityTargetValue: Swift.Float {
+    get
+  }
+}
+public protocol AEAD {
+  static var kLen: Swift.Int { get }
+  static var ivRange: Swift.Range<Swift.Int> { get }
+}
+@available(iOS 9.0, macOS 10.11, *)
+extension UIKit.UILayoutGuide {
+  @_Concurrency.MainActor(unsafe) public var snp: InstaPlaySDK.ConstraintLayoutGuideDSL {
+    get
+  }
+}
+final public class AES {
+  public enum Error : Swift.Error {
+    case invalidKeySize
+    case dataPaddingRequired
+    case invalidData
+    public static func == (a: InstaPlaySDK.AES.Error, b: InstaPlaySDK.AES.Error) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum Variant : Swift.Int {
+    case aes128, aes192, aes256
+    public init?(rawValue: Swift.Int)
+    public typealias RawValue = Swift.Int
+    public var rawValue: Swift.Int {
+      get
+    }
+  }
+  public static let blockSize: Swift.Int
+  final public let keySize: Swift.Int
+  final public let variant: InstaPlaySDK.AES.Variant
+  public init(key: Swift.Array<Swift.UInt8>, blockMode: InstaPlaySDK.BlockMode, padding: InstaPlaySDK.Padding = .pkcs7) throws
+  @objc deinit
+}
+extension InstaPlaySDK.AES : InstaPlaySDK.Cipher {
+  final public func encrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  final public func decrypt(_ bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+public enum PKCS5 {
+}
+extension InstaPlaySDK.ChaCha20 {
+  convenience public init(key: Swift.String, iv: Swift.String) throws
+}
+public protocol LayoutConstraintItem : AnyObject {
+}
+@available(iOS 9.0, macOS 10.11, *)
+extension UIKit.UILayoutGuide : InstaPlaySDK.LayoutConstraintItem {
+}
+extension UIKit.UIView : InstaPlaySDK.LayoutConstraintItem {
+}
+public protocol _UInt8Type {
+}
+extension Swift.UInt8 : InstaPlaySDK._UInt8Type {
+}
+extension Swift.UInt8 {
+  public func bits() -> [InstaPlaySDK.Bit]
+  public func bits() -> Swift.String
+}
+public protocol Updatable {
+  mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool) throws -> Swift.Array<Swift.UInt8>
+  mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool, output: (_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+}
+extension InstaPlaySDK.Updatable {
+  public mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false, output: (_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+  public mutating func update(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+  public mutating func update(withBytes bytes: Swift.Array<Swift.UInt8>, isLast: Swift.Bool = false) throws -> Swift.Array<Swift.UInt8>
+  public mutating func update(withBytes bytes: Swift.Array<Swift.UInt8>, isLast: Swift.Bool = false, output: (_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+  public mutating func finish(withBytes bytes: Swift.ArraySlice<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  public mutating func finish(withBytes bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+  public mutating func finish() throws -> Swift.Array<Swift.UInt8>
+  public mutating func finish(withBytes bytes: Swift.ArraySlice<Swift.UInt8>, output: (_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+  public mutating func finish(withBytes bytes: Swift.Array<Swift.UInt8>, output: (_ bytes: Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+  public mutating func finish(output: (Swift.Array<Swift.UInt8>) -> Swift.Void) throws
+}
+extension InstaPlaySDK.AES : InstaPlaySDK.Cryptors {
+  final public func makeEncryptor() throws -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+  final public func makeDecryptor() throws -> InstaPlaySDK.Cryptor & InstaPlaySDK.Updatable
+}
+public func demoServer(_ publicDir: Swift.String) -> InstaPlaySDK.HttpServer
+@_hasMissingDesignatedInitializers open class ReaderBuilder {
+  @objc deinit
+}
+final public class Scrypt {
+  public init(password: Swift.Array<Swift.UInt8>, salt: Swift.Array<Swift.UInt8>, dkLen: Swift.Int, N: Swift.Int, r: Swift.Int, p: Swift.Int) throws
+  final public func calculate() throws -> [Swift.UInt8]
+  @objc deinit
+}
+public protocol Authenticator {
+  func authenticate(_ bytes: Swift.Array<Swift.UInt8>) throws -> Swift.Array<Swift.UInt8>
+}
+extension Foundation.Data {
+  public func checksum() -> Swift.UInt16
+  public func md5() -> Foundation.Data
+  public func sha1() -> Foundation.Data
+  public func sha224() -> Foundation.Data
+  public func sha256() -> Foundation.Data
+  public func sha384() -> Foundation.Data
+  public func sha512() -> Foundation.Data
+  public func sha3(_ variant: InstaPlaySDK.SHA3.Variant) -> Foundation.Data
+  public func crc32(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Foundation.Data
+  public func crc32c(seed: Swift.UInt32? = nil, reflect: Swift.Bool = true) -> Foundation.Data
+  public func crc16(seed: Swift.UInt16? = nil) -> Foundation.Data
+  public func encrypt(cipher: InstaPlaySDK.Cipher) throws -> Foundation.Data
+  public func decrypt(cipher: InstaPlaySDK.Cipher) throws -> Foundation.Data
+  public func authenticate(with authenticator: InstaPlaySDK.Authenticator) throws -> Foundation.Data
+}
+extension Foundation.Data {
+  public init(hex: Swift.String)
+  public var bytes: Swift.Array<Swift.UInt8> {
+    get
+  }
+  public func toHexString() -> Swift.String
+}
+public enum PlayerState {
+  case notSetURL
+  case readyToPlay
+  case buffering
+  case bufferFinished
+  case playedToTheEnd
+  case error
+  public static func == (a: InstaPlaySDK.PlayerState, b: InstaPlaySDK.PlayerState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum PlayerAspectRatio : Swift.Int {
+  case `default`
+  case sixteen2NINE
+  case four2THREE
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public enum PlayerAdEvent : Swift.Int {
+  case AD_BREAK_READY
+  case AD_BREAK_ENDED
+  case AD_BREAK_STARTED
+  case ALL_ADS_COMPLETED
+  case CLICKED
+  case COMPLETE
+  case CUEPOINTS_CHANGED
+  case FIRST_QUARTILE
+  case LOADED
+  case LOG
+  case MIDPOINT
+  case PAUSE
+  case RESUME
+  case SKIPPED
+  case STARTED
+  case STREAM_LOADED
+  case STREAM_STARTED
+  case TAPPED
+  case THIRD_QUARTILE
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public enum PlayerAdErrorType : Swift.Int {
+  case VAST_MALFORMED_RESPONSE
+  case UNKNOWN_AD_RESPONSE
+  case VAST_LOAD_TIMEOUT
+  case VAST_TOO_MANY_REDIRECTS
+  case VAST_INVALID_URL
+  case VIDEO_PLAY_ERROR
+  case VAST_MEDIA_LOAD_TIMEOUT
+  case VAST_LINEAR_ASSET_MISMATCH
+  case COMPANION_AD_LOADING_FAILED
+  case UNKNOWN_ERROR
+  case PLAYLIST_MALFORMED_RESPONSE
+  case FAILED_TO_REQUEST_ADS
+  case REQUIRED_LISTENERS_NOT_ADDED
+  case VAST_ASSET_NOT_FOUND
+  case ADSLOT_NOT_VISIBLE
+  case VAST_EMPTY_RESPONSE
+  case FAILED_LOADING_AD
+  case STREAM_INITIALIZATION_FAILED
+  case INVALID_ARGUMENTS
+  case API_ERROR
+  case IOS_RUNTIME_TOO_OLD
+  case VIDEO_ELEMENT_USED
+  case VIDEO_ELEMENT_REQUIRED
+  case CONTENT_PLAYHEAD_MISSING
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public protocol InstaPlayPlayerEventsDelegate : AnyObject {
+  func onReady(player: InstaPlaySDK.InstaPlay)
+  func onPlay(player: InstaPlaySDK.InstaPlay)
+  func onPause(player: InstaPlaySDK.InstaPlay)
+  func onBuffering(player: InstaPlaySDK.InstaPlay)
+  func onBufferingFinished(player: InstaPlaySDK.InstaPlay)
+  func onComplete(player: InstaPlaySDK.InstaPlay)
+  func onError(player: InstaPlaySDK.InstaPlay, error: Foundation.NSError?)
+  func onTimeInfo(player: InstaPlaySDK.InstaPlay)
+  func onPositionChanged(player: InstaPlaySDK.InstaPlay)
+  func onFullScreen(player: InstaPlaySDK.InstaPlay, fullScreenEvent isFullScreen: Swift.Bool)
+  func onPlayerStateChange(player: InstaPlaySDK.InstaPlay, playerStateDidChange state: InstaPlaySDK.PlayerState)
+}
+public protocol InstaPlayTrackEventsDelegate : AnyObject {
+  func onVideoTracks(player: InstaPlaySDK.InstaPlay)
+  func onVideoTrackChanged(player: InstaPlaySDK.InstaPlay)
+  func onAudioTracks(player: InstaPlaySDK.InstaPlay)
+  func onAudioTrackChanged(player: InstaPlaySDK.InstaPlay)
+  func onCaptionTracks(player: InstaPlaySDK.InstaPlay)
+  func onCaptionTrackChanged(player: InstaPlaySDK.InstaPlay)
+}
+public protocol InstaPlayAdEventsDelegate : AnyObject {
+  func onAdEvent(player: InstaPlaySDK.InstaPlay, adEvent: InstaPlaySDK.PlayerAdEvent)
+  func onAdError(player: InstaPlaySDK.InstaPlay, adErrorType: InstaPlaySDK.PlayerAdErrorType, adErrorMessage: Swift.String)
+  func onAdProgress(player: InstaPlaySDK.InstaPlay, currentTime: Foundation.TimeInterval, totalTime: Foundation.TimeInterval)
+  func onStreamAdEvent(player: InstaPlaySDK.InstaPlay, adEvent: InstaPlaySDK.PlayerAdEvent)
+  func onStreamAdError(player: InstaPlaySDK.InstaPlay, adErrorType: InstaPlaySDK.PlayerAdErrorType, adErrorMessage: Swift.String)
+  func skipAd(player: InstaPlaySDK.InstaPlay, adbreakStartTime: Foundation.TimeInterval, currentPlayerTime: Foundation.TimeInterval) -> Swift.Bool
+}
+public protocol InstaPlayPlaybackControlDelegate : AnyObject {
+  func canPlayMedia(player: InstaPlaySDK.InstaPlay) -> Swift.Bool
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) open class InstaPlay : UIKit.UIView, GoogleInteractiveMediaAds.IMAAdsLoaderDelegate, GoogleInteractiveMediaAds.IMAAdsManagerDelegate {
+  @_Concurrency.MainActor(unsafe) weak open var playerEventsDelegate: InstaPlaySDK.InstaPlayPlayerEventsDelegate?
+  @_Concurrency.MainActor(unsafe) weak open var playerTrackEventsDelegate: InstaPlaySDK.InstaPlayTrackEventsDelegate?
+  @_Concurrency.MainActor(unsafe) weak open var playerAdEventsDelegate: InstaPlaySDK.InstaPlayAdEventsDelegate?
+  @_Concurrency.MainActor(unsafe) weak open var playerPlaybackControlDelegate: InstaPlaySDK.InstaPlayPlaybackControlDelegate?
+  @_Concurrency.MainActor(unsafe) open var backBlock: ((Swift.Bool) -> Swift.Void)?
+  @_Concurrency.MainActor(unsafe) open var tapGesture: UIKit.UITapGestureRecognizer!
+  @_Concurrency.MainActor(unsafe) open var panGesture: UIKit.UIPanGestureRecognizer!
+  @_Concurrency.MainActor(unsafe) open var videoGravity: AVFoundation.AVLayerVideoGravity {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) open var isPlaying: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) open var isUIEnabled: Swift.Bool! {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) open var playTimeDidChange: ((Foundation.TimeInterval, Foundation.TimeInterval) -> Swift.Void)?
+  @_Concurrency.MainActor(unsafe) open var playStateDidChange: ((Swift.Bool) -> Swift.Void)?
+  @_Concurrency.MainActor(unsafe) open var audioTrack: Swift.String! {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) open var audioTracks: [Swift.String]! {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) open var videoTrack: InstaPlaySDK.InstaPlayMediaItem! {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) open var videoTracks: [InstaPlaySDK.InstaPlayMediaItem]! {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) open var captionTrack: Swift.String! {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) open var captionTracks: [Swift.String]! {
+    get
+  }
+  @_Concurrency.MainActor(unsafe) open var title: Swift.String! {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) public var isMuted: Swift.Bool {
+    get
+    set
+  }
+  @_Concurrency.MainActor(unsafe) public var shouldSeekTo: Swift.Double
+  @_Concurrency.MainActor(unsafe) final public let serverPort: Swift.UInt
+  @_Concurrency.MainActor(unsafe) public var filterQuality: [Swift.Int]
+  @_Concurrency.MainActor(unsafe) open func playEncryptedDownloadedMedia(id: Swift.String, title: Swift.String = "", thumbnailURL: Swift.String = "")
+  @_Concurrency.MainActor(unsafe) open func playMedia(url: Foundation.URL, title: Swift.String = "", thumbnailURL: Swift.String = "", isAdaptiveHLS: Swift.Bool = false, mediaDurationInSeconds: Swift.Double = 0)
+  @_Concurrency.MainActor(unsafe) open func resetPlayer()
+  @_Concurrency.MainActor(unsafe) open func playMedia(mediaItems: [InstaPlaySDK.InstaPlayMediaItem], mediatitle: Swift.String = "", thumbnailURL: Swift.String? = nil)
+  @_Concurrency.MainActor(unsafe) open func playAudio(url: Foundation.URL, title: Swift.String = "", coverArt: Swift.String = "", mediaDurationInSeconds: Swift.Double = 0)
+  @_Concurrency.MainActor(unsafe) open func autoPlay()
+  @_Concurrency.MainActor(unsafe) open func play()
+  @_Concurrency.MainActor(unsafe) open func resumeAfterAd()
+  @_Concurrency.MainActor(unsafe) open func pause(allowAutoPlay allow: Swift.Bool = false, forcePausePlayback: Swift.Bool = false)
+  @_Concurrency.MainActor(unsafe) open func seek(_ to: Foundation.TimeInterval)
+  @_Concurrency.MainActor(unsafe) open func autoFadeOutControlBar()
+  @_Concurrency.MainActor(unsafe) open func cancelAutoFadeOutControlBar()
+  @_Concurrency.MainActor(unsafe) open func updateUI(_ isFullScreen: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) open func addVolume()
+  @_Concurrency.MainActor(unsafe) open func reduceVolume()
+  @_Concurrency.MainActor(unsafe) open func prepareToDealloc()
+  @objc deinit
+  @_Concurrency.MainActor(unsafe) @objc required dynamic public init?(coder aDecoder: Foundation.NSCoder)
+  @_Concurrency.MainActor(unsafe) convenience public init(customControllView: InstaPlaySDK.InstaPlayCustomControlView?, frame: CoreFoundation.CGRect)
+  @_Concurrency.MainActor(unsafe) @objc convenience dynamic public init()
+  @_Concurrency.MainActor(unsafe) open func setUpAdsLoader()
+  @_Concurrency.MainActor(unsafe) open func requestAds(ad: InstaPlaySDK.InstaAds)
+  @_Concurrency.MainActor(unsafe) public func StopServer()
+  @_Concurrency.MainActor(unsafe) @objc public func adsLoader(_ loader: GoogleInteractiveMediaAds.IMAAdsLoader!, adsLoadedWith adsLoadedData: GoogleInteractiveMediaAds.IMAAdsLoadedData!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsLoader(_ loader: GoogleInteractiveMediaAds.IMAAdsLoader!, failedWith adErrorData: GoogleInteractiveMediaAds.IMAAdLoadingErrorData!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManager(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!, didReceive event: GoogleInteractiveMediaAds.IMAAdEvent!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManager(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!, didReceive error: GoogleInteractiveMediaAds.IMAAdError!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManagerDidRequestContentPause(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManagerDidRequestContentResume(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManagerAdDidStartBuffering(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!)
+  @_Concurrency.MainActor(unsafe) @objc public func adsManager(_ adsManager: GoogleInteractiveMediaAds.IMAAdsManager!, adDidProgressToTime mediaTime: Foundation.TimeInterval, totalTime: Foundation.TimeInterval)
+}
+extension InstaPlaySDK.InstaPlay : GoogleInteractiveMediaAds.IMAStreamManagerDelegate {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func streamManager(_ streamManager: GoogleInteractiveMediaAds.IMAStreamManager!, didReceive event: GoogleInteractiveMediaAds.IMAAdEvent!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func streamManager(_ streamManager: GoogleInteractiveMediaAds.IMAStreamManager!, didReceive error: GoogleInteractiveMediaAds.IMAAdError!)
+  @_Concurrency.MainActor(unsafe) public func streamManager(_ streamManager: GoogleInteractiveMediaAds.IMAStreamManager!, adDidProgressToTime time: Foundation.TimeInterval, adDuration: Foundation.TimeInterval, adPosition: Swift.Int, totalAds: Swift.Int, adBreakDuration: Foundation.TimeInterval)
+}
+extension InstaPlaySDK.InstaPlay : InstaPlaySDK.InstaPlayControlViewDelegate {
+  @_Concurrency.MainActor(unsafe) public func controlViewDidChooseDefinition(_ index: Swift.Int)
+  @_Concurrency.MainActor(unsafe) public func controlViewDidPressOnReplay()
+}
+extension InstaPlaySDK.InstaPlay {
+  @_Concurrency.MainActor(unsafe) public func showErrorToast(message: Swift.String, doesNotHide: Swift.Bool = false, hideToastAfterInMilliseconds: Swift.Int = 5000)
+}
+extension InstaPlaySDK.InstaPlay {
+  @_Concurrency.MainActor(unsafe) public func showLoader()
+  @_Concurrency.MainActor(unsafe) public func hideLoader()
+}
+extension InstaPlaySDK.InstaPlay : UIKit.UIGestureRecognizerDelegate {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func gestureRecognizer(_ gestureRecognizer: UIKit.UIGestureRecognizer, shouldRecognizeSimultaneouslyWith otherGestureRecognizer: UIKit.UIGestureRecognizer) -> Swift.Bool
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func gestureRecognizer(_ gestureRecognizer: UIKit.UIGestureRecognizer, shouldReceive touch: UIKit.UITouch) -> Swift.Bool
+}
+extension InstaPlaySDK.InstaPlay {
+  @_Concurrency.MainActor(unsafe) public func muteAudio()
+  @_Concurrency.MainActor(unsafe) public func unMuteAudio()
+}
+@_hasMissingDesignatedInitializers public class ConstraintDescription {
+  @objc deinit
+}
+public protocol ConstraintInsetTarget : InstaPlaySDK.ConstraintConstantTarget {
+}
+extension Swift.Int : InstaPlaySDK.ConstraintInsetTarget {
+}
+extension Swift.UInt : InstaPlaySDK.ConstraintInsetTarget {
+}
+extension Swift.Float : InstaPlaySDK.ConstraintInsetTarget {
+}
+extension Swift.Double : InstaPlaySDK.ConstraintInsetTarget {
+}
+extension CoreFoundation.CGFloat : InstaPlaySDK.ConstraintInsetTarget {
+}
+extension UIKit.UIEdgeInsets : InstaPlaySDK.ConstraintInsetTarget {
+}
+public class HttpRequest {
+  public var path: Swift.String
+  public var queryParams: [(Swift.String, Swift.String)]
+  public var method: Swift.String
+  public var headers: [Swift.String : Swift.String]
+  public var body: [Swift.UInt8]
+  public var address: Swift.String?
+  public var params: [Swift.String : Swift.String]
+  public init()
+  public func hasTokenForHeader(_ headerName: Swift.String, token: Swift.String) -> Swift.Bool
+  public func parseUrlencodedForm() -> [(Swift.String, Swift.String)]
+  public struct MultiPart {
+    public let headers: [Swift.String : Swift.String]
+    public let body: [Swift.UInt8]
+    public var name: Swift.String? {
+      get
+    }
+    public var fileName: Swift.String? {
+      get
+    }
+  }
+  public func parseMultiPartFormData() -> [InstaPlaySDK.HttpRequest.MultiPart]
+  @objc deinit
+}
+extension InstaPlaySDK.Poly1305.Error : Swift.Equatable {}
+extension InstaPlaySDK.Poly1305.Error : Swift.Hashable {}
+extension InstaPlaySDK.WebSocketSession.OpCode : Swift.Equatable {}
+extension InstaPlaySDK.WebSocketSession.OpCode : Swift.Hashable {}
+extension InstaPlaySDK.WebSocketSession.OpCode : Swift.RawRepresentable {}
+extension InstaPlaySDK.WebSocketSession.Control : Swift.Equatable {}
+extension InstaPlaySDK.WebSocketSession.Control : Swift.Hashable {}
+extension InstaPlaySDK.HMAC.Error : Swift.Equatable {}
+extension InstaPlaySDK.HMAC.Error : Swift.Hashable {}
+extension InstaPlaySDK.HMAC.Variant : Swift.Equatable {}
+extension InstaPlaySDK.HMAC.Variant : Swift.Hashable {}
+extension InstaPlaySDK.SHA3.Variant : Swift.Equatable {}
+extension InstaPlaySDK.SHA3.Variant : Swift.Hashable {}
+extension InstaPlaySDK.GCM.Mode : Swift.Equatable {}
+extension InstaPlaySDK.GCM.Mode : Swift.Hashable {}
+extension InstaPlaySDK.GCM.Error : Swift.Equatable {}
+extension InstaPlaySDK.GCM.Error : Swift.Hashable {}
+extension InstaPlaySDK.PKCS5.PBKDF2.Error : Swift.Equatable {}
+extension InstaPlaySDK.PKCS5.PBKDF2.Error : Swift.Hashable {}
+extension InstaPlaySDK.Padding : Swift.Equatable {}
+extension InstaPlaySDK.Padding : Swift.Hashable {}
+extension InstaPlaySDK.CCM : InstaPlaySDK.BlockMode {}
+extension InstaPlaySDK.CCM.Error : Swift.Equatable {}
+extension InstaPlaySDK.CCM.Error : Swift.Hashable {}
+extension InstaPlaySDK.HttpServerIO.HttpServerIOState : Swift.Equatable {}
+extension InstaPlaySDK.HttpServerIO.HttpServerIOState : Swift.Hashable {}
+extension InstaPlaySDK.HttpServerIO.HttpServerIOState : Swift.RawRepresentable {}
+extension InstaPlaySDK.HKDF.Error : Swift.Equatable {}
+extension InstaPlaySDK.HKDF.Error : Swift.Hashable {}
+extension InstaPlaySDK.CipherError : Swift.Equatable {}
+extension InstaPlaySDK.CipherError : Swift.Hashable {}
+extension InstaPlaySDK.CBC.Error : Swift.Equatable {}
+extension InstaPlaySDK.CBC.Error : Swift.Hashable {}
+extension InstaPlaySDK.SHA2.Variant : Swift.Equatable {}
+extension InstaPlaySDK.SHA2.Variant : Swift.Hashable {}
+extension InstaPlaySDK.Blowfish.Error : Swift.Equatable {}
+extension InstaPlaySDK.Blowfish.Error : Swift.Hashable {}
+extension InstaPlaySDK.InstaAdType : Swift.Equatable {}
+extension InstaPlaySDK.InstaAdType : Swift.Hashable {}
+extension InstaPlaySDK.InstaAdState : Swift.Equatable {}
+extension InstaPlaySDK.InstaAdState : Swift.Hashable {}
+extension InstaPlaySDK.CBCMAC.Error : Swift.Equatable {}
+extension InstaPlaySDK.CBCMAC.Error : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayTopBarShowCase : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlayTopBarShowCase : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayTopBarShowCase : Swift.RawRepresentable {}
+extension InstaPlaySDK.InstaPlaySortOrder : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlaySortOrder : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlaySortOrder : Swift.RawRepresentable {}
+extension InstaPlaySDK.InstaPlayVideoTrackDisplayText : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlayVideoTrackDisplayText : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayVideoTrackDisplayText : Swift.RawRepresentable {}
+extension InstaPlaySDK.Rabbit.Error : Swift.Equatable {}
+extension InstaPlaySDK.Rabbit.Error : Swift.Hashable {}
+extension InstaPlaySDK.Bit : Swift.Equatable {}
+extension InstaPlaySDK.Bit : Swift.Hashable {}
+extension InstaPlaySDK.Bit : Swift.RawRepresentable {}
+extension InstaPlaySDK.CTR : InstaPlaySDK.BlockMode {}
+extension InstaPlaySDK.CTR.Error : Swift.Equatable {}
+extension InstaPlaySDK.CTR.Error : Swift.Hashable {}
+extension InstaPlaySDK.PCBC.Error : Swift.Equatable {}
+extension InstaPlaySDK.PCBC.Error : Swift.Hashable {}
+extension InstaPlaySDK.OFB.Error : Swift.Equatable {}
+extension InstaPlaySDK.OFB.Error : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayDownloaderTaskQueueErrors : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlayDownloaderTaskQueueErrors : Swift.Hashable {}
+extension InstaPlaySDK.SerializationError : Swift.Equatable {}
+extension InstaPlaySDK.SerializationError : Swift.Hashable {}
+extension InstaPlaySDK.NVActivityIndicatorType : Swift.Equatable {}
+extension InstaPlaySDK.NVActivityIndicatorType : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayDownloadState : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlayDownloadState : Swift.Hashable {}
+extension InstaPlaySDK.InstaPlayDownloadTaskError : Swift.Equatable {}
+extension InstaPlaySDK.InstaPlayDownloadTaskError : Swift.Hashable {}
+extension InstaPlaySDK.PKCS5.PBKDF1.Error : Swift.Equatable {}
+extension InstaPlaySDK.PKCS5.PBKDF1.Error : Swift.Hashable {}
+extension InstaPlaySDK.PKCS5.PBKDF1.Variant : Swift.Equatable {}
+extension InstaPlaySDK.PKCS5.PBKDF1.Variant : Swift.Hashable {}
+extension InstaPlaySDK.ChaCha20.Error : Swift.Equatable {}
+extension InstaPlaySDK.ChaCha20.Error : Swift.Hashable {}
+extension InstaPlaySDK.CFB.Error : Swift.Equatable {}
+extension InstaPlaySDK.CFB.Error : Swift.Hashable {}
+extension InstaPlaySDK.AES.Error : Swift.Equatable {}
+extension InstaPlaySDK.AES.Error : Swift.Hashable {}
+extension InstaPlaySDK.AES.Variant : Swift.Equatable {}
+extension InstaPlaySDK.AES.Variant : Swift.Hashable {}
+extension InstaPlaySDK.AES.Variant : Swift.RawRepresentable {}
+extension InstaPlaySDK.PlayerState : Swift.Equatable {}
+extension InstaPlaySDK.PlayerState : Swift.Hashable {}
+extension InstaPlaySDK.PlayerAspectRatio : Swift.Equatable {}
+extension InstaPlaySDK.PlayerAspectRatio : Swift.Hashable {}
+extension InstaPlaySDK.PlayerAspectRatio : Swift.RawRepresentable {}
+extension InstaPlaySDK.PlayerAdEvent : Swift.Equatable {}
+extension InstaPlaySDK.PlayerAdEvent : Swift.Hashable {}
+extension InstaPlaySDK.PlayerAdEvent : Swift.RawRepresentable {}
+extension InstaPlaySDK.PlayerAdErrorType : Swift.Equatable {}
+extension InstaPlaySDK.PlayerAdErrorType : Swift.Hashable {}
+extension InstaPlaySDK.PlayerAdErrorType : Swift.RawRepresentable {}

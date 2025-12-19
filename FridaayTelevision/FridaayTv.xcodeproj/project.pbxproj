@@ -1,0 +1,1061 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		332844C82B7CA4CE00B7D3A7 /* DeleteProfileTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332844C72B7CA4CD00B7D3A7 /* DeleteProfileTvView.swift */; };
+		332844CB2B7CA69D00B7D3A7 /* OttButtonTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332844CA2B7CA69D00B7D3A7 /* OttButtonTvView.swift */; };
+		335E52182AFCBB0F0034FE7A /* CategoriesTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E52172AFCBB0F0034FE7A /* CategoriesTvView.swift */; };
+		335E521A2AFCDEE50034FE7A /* ChooseIconTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E52192AFCDEE50034FE7A /* ChooseIconTvView.swift */; };
+		335E521D2AFCE0710034FE7A /* Filter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E521C2AFCE0710034FE7A /* Filter.swift */; };
+		335E52202AFD1E1C0034FE7A /* NotificationsTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E521F2AFD1E1B0034FE7A /* NotificationsTvView.swift */; };
+		335E52232B03940B0034FE7A /* ErrorAlertTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E52222B03940B0034FE7A /* ErrorAlertTvView.swift */; };
+		335E52252B0396240034FE7A /* ColorTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335E52242B0396240034FE7A /* ColorTheme.swift */; };
+		3362FB4C2B8CBEFA00210A58 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3362FB4E2B8CBEFA00210A58 /* Localizable.strings */; };
+		336D86692C198DDF00203FAF /* FridaayOttCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 33B6E1D82AF380350062818D /* FridaayOttCore.framework */; };
+		336D866A2C198DDF00203FAF /* FridaayOttCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 33B6E1D82AF380350062818D /* FridaayOttCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		33877F522AF4EB52000AE5E8 /* SignInTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33877F512AF4EB52000AE5E8 /* SignInTvView.swift */; };
+		339CB93B2AF3BC57003C7A56 /* SearchTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 339CB93A2AF3BC57003C7A56 /* SearchTvView.swift */; };
+		33B3F6172B6A6F94001A9BFC /* LottieTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B3F6162B6A6F94001A9BFC /* LottieTvView.swift */; };
+		33B3F6192B6A71CA001A9BFC /* fridaay_logo.json in Resources */ = {isa = PBXBuildFile; fileRef = 33B3F6182B6A71CA001A9BFC /* fridaay_logo.json */; };
+		33B3F61B2B6A8BDF001A9BFC /* ContentTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B3F61A2B6A8BDF001A9BFC /* ContentTvView.swift */; };
+		33B6E1CF2AF1022B0062818D /* HomeTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B6E1CE2AF1022B0062818D /* HomeTvView.swift */; };
+		33B6E1D22AF127890062818D /* VTabView in Frameworks */ = {isa = PBXBuildFile; productRef = 33B6E1D12AF127890062818D /* VTabView */; };
+		33B6E1D52AF25FB70062818D /* MovieInfoTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B6E1D42AF25FB70062818D /* MovieInfoTvView.swift */; };
+		33B6E1D72AF2816C0062818D /* MoreLikeThisTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B6E1D62AF2816C0062818D /* MoreLikeThisTvView.swift */; };
+		33C191EF2B0B469E00FF1ACB /* SplashTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C191EE2B0B469E00FF1ACB /* SplashTvView.swift */; };
+		33C191F22B0C949500FF1ACB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C191F12B0C949500FF1ACB /* SceneDelegate.swift */; };
+		33C191F62B0C95DE00FF1ACB /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C191F52B0C95DE00FF1ACB /* MainViewController.swift */; };
+		33C191F92B0C962B00FF1ACB /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C191F82B0C962B00FF1ACB /* LoginViewController.swift */; };
+		33C191FD2B0C9EB800FF1ACB /* ParentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C191FC2B0C9EB800FF1ACB /* ParentView.swift */; };
+		6E603D2B2AE15A3000525514 /* FridaayTvApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D2A2AE15A3000525514 /* FridaayTvApp.swift */; };
+		6E603D2D2AE15A3000525514 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D2C2AE15A3000525514 /* ContentView.swift */; };
+		6E603D2F2AE15A3200525514 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E603D2E2AE15A3200525514 /* Assets.xcassets */; };
+		6E603D322AE15A3200525514 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E603D312AE15A3200525514 /* Preview Assets.xcassets */; };
+		6E603D342AE15A3200525514 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D332AE15A3200525514 /* Persistence.swift */; };
+		6E603D372AE15A3200525514 /* FridaayTv.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D352AE15A3200525514 /* FridaayTv.xcdatamodeld */; };
+		6E603D412AE15A3200525514 /* FridaayTvTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D402AE15A3200525514 /* FridaayTvTests.swift */; };
+		6E603D4B2AE15A3200525514 /* FridaayTvUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D4A2AE15A3200525514 /* FridaayTvUITests.swift */; };
+		6E603D4D2AE15A3200525514 /* FridaayTvUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603D4C2AE15A3200525514 /* FridaayTvUITestsLaunchTests.swift */; };
+		6E603DA22AE15D1000525514 /* EditProfileTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603DA12AE15D1000525514 /* EditProfileTvView.swift */; };
+		6E603DA52AE1631300525514 /* ColorPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603DA42AE1631300525514 /* ColorPalette.swift */; };
+		6E603DA72AE1641700525514 /* UIColorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603DA62AE1641700525514 /* UIColorExtension.swift */; };
+		6E603DAA2AEA53F700525514 /* ChooseProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E603DA92AEA53F700525514 /* ChooseProfileView.swift */; };
+		A6CF890F9B9AE8885BB80A9F /* Pods_FridaayTv.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C8076CCE91B56DA3DFE20CA /* Pods_FridaayTv.framework */; };
+		C1034DF72D3A7A4A00BF9CB2 /* VideoPlayerTvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1034DF62D3A7A4A00BF9CB2 /* VideoPlayerTvView.swift */; };
+		C1C43E78BC22B5E84FCF356B /* Pods_FridaayTvTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 363EC0321BEEABAEF440BB19 /* Pods_FridaayTvTests.framework */; };
+		E29C358A9A0E8ACFB7EB50BE /* Pods_FridaayTv_FridaayTvUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DD14A208D91FA71697EB010 /* Pods_FridaayTv_FridaayTvUITests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E603D3D2AE15A3200525514 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E603D1F2AE15A3000525514 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6E603D262AE15A3000525514;
+			remoteInfo = FridaayTv;
+		};
+		6E603D472AE15A3200525514 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6E603D1F2AE15A3000525514 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6E603D262AE15A3000525514;
+			remoteInfo = FridaayTv;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		336D866B2C198DDF00203FAF /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				336D866A2C198DDF00203FAF /* FridaayOttCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00D626C0611B740BFCEB24C9 /* Pods-FridaayTv.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTv.debug.xcconfig"; path = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv.debug.xcconfig"; sourceTree = "<group>"; };
+		1C8076CCE91B56DA3DFE20CA /* Pods_FridaayTv.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FridaayTv.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DD14A208D91FA71697EB010 /* Pods_FridaayTv_FridaayTvUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FridaayTv_FridaayTvUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1FC869775464BFF2FBB36928 /* Pods-FridaayTvTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTvTests.release.xcconfig"; path = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests.release.xcconfig"; sourceTree = "<group>"; };
+		332844C72B7CA4CD00B7D3A7 /* DeleteProfileTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteProfileTvView.swift; sourceTree = "<group>"; };
+		332844CA2B7CA69D00B7D3A7 /* OttButtonTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OttButtonTvView.swift; sourceTree = "<group>"; };
+		335E52172AFCBB0F0034FE7A /* CategoriesTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesTvView.swift; sourceTree = "<group>"; };
+		335E52192AFCDEE50034FE7A /* ChooseIconTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseIconTvView.swift; sourceTree = "<group>"; };
+		335E521C2AFCE0710034FE7A /* Filter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Filter.swift; sourceTree = "<group>"; };
+		335E521F2AFD1E1B0034FE7A /* NotificationsTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsTvView.swift; sourceTree = "<group>"; };
+		335E52222B03940B0034FE7A /* ErrorAlertTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorAlertTvView.swift; sourceTree = "<group>"; };
+		335E52242B0396240034FE7A /* ColorTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorTheme.swift; sourceTree = "<group>"; };
+		3362FB4D2B8CBEFA00210A58 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		33689BE32AF4B9280023E12C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		336D86612C1984DB00203FAF /* InstaPlaySDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = InstaPlaySDK.xcframework; sourceTree = "<group>"; };
+		336D86662C19850B00203FAF /* GoogleInteractiveMediaAds.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = GoogleInteractiveMediaAds.xcframework; sourceTree = "<group>"; };
+		336D86822C19910A00203FAF /* InstaPlaySDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = InstaPlaySDK.xcframework; sourceTree = "<group>"; };
+		33877F512AF4EB52000AE5E8 /* SignInTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInTvView.swift; sourceTree = "<group>"; };
+		339CB93A2AF3BC57003C7A56 /* SearchTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchTvView.swift; sourceTree = "<group>"; };
+		33B3F6162B6A6F94001A9BFC /* LottieTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieTvView.swift; sourceTree = "<group>"; };
+		33B3F6182B6A71CA001A9BFC /* fridaay_logo.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = fridaay_logo.json; sourceTree = "<group>"; };
+		33B3F61A2B6A8BDF001A9BFC /* ContentTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentTvView.swift; sourceTree = "<group>"; };
+		33B6E1CE2AF1022B0062818D /* HomeTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTvView.swift; sourceTree = "<group>"; };
+		33B6E1D42AF25FB70062818D /* MovieInfoTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieInfoTvView.swift; sourceTree = "<group>"; };
+		33B6E1D62AF2816C0062818D /* MoreLikeThisTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreLikeThisTvView.swift; sourceTree = "<group>"; };
+		33B6E1D82AF380350062818D /* FridaayOttCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = FridaayOttCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		33C191EE2B0B469E00FF1ACB /* SplashTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashTvView.swift; sourceTree = "<group>"; };
+		33C191F12B0C949500FF1ACB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		33C191F52B0C95DE00FF1ACB /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		33C191F82B0C962B00FF1ACB /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		33C191FC2B0C9EB800FF1ACB /* ParentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentView.swift; sourceTree = "<group>"; };
+		363EC0321BEEABAEF440BB19 /* Pods_FridaayTvTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FridaayTvTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E603D272AE15A3000525514 /* FridaayTv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FridaayTv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E603D2A2AE15A3000525514 /* FridaayTvApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridaayTvApp.swift; sourceTree = "<group>"; };
+		6E603D2C2AE15A3000525514 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6E603D2E2AE15A3200525514 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E603D312AE15A3200525514 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		6E603D332AE15A3200525514 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		6E603D362AE15A3200525514 /* FridaayTv.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FridaayTv.xcdatamodel; sourceTree = "<group>"; };
+		6E603D3C2AE15A3200525514 /* FridaayTvTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FridaayTvTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E603D402AE15A3200525514 /* FridaayTvTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridaayTvTests.swift; sourceTree = "<group>"; };
+		6E603D462AE15A3200525514 /* FridaayTvUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FridaayTvUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E603D4A2AE15A3200525514 /* FridaayTvUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridaayTvUITests.swift; sourceTree = "<group>"; };
+		6E603D4C2AE15A3200525514 /* FridaayTvUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridaayTvUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		6E603DA12AE15D1000525514 /* EditProfileTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileTvView.swift; sourceTree = "<group>"; };
+		6E603DA42AE1631300525514 /* ColorPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPalette.swift; sourceTree = "<group>"; };
+		6E603DA62AE1641700525514 /* UIColorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIColorExtension.swift; sourceTree = "<group>"; };
+		6E603DA92AEA53F700525514 /* ChooseProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseProfileView.swift; sourceTree = "<group>"; };
+		A59923BDC26191EEC353B10A /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTv-FridaayTvUITests.debug.xcconfig"; path = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		C1034DF62D3A7A4A00BF9CB2 /* VideoPlayerTvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerTvView.swift; sourceTree = "<group>"; };
+		C8FF4BCB1C8C266B3D5F23AB /* Pods-FridaayTvTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTvTests.debug.xcconfig"; path = "Target Support Files/Pods-FridaayTvTests/Pods-FridaayTvTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D14F8680CFBEF1BD9AC7757F /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTv-FridaayTvUITests.release.xcconfig"; path = "Target Support Files/Pods-FridaayTv-FridaayTvUITests/Pods-FridaayTv-FridaayTvUITests.release.xcconfig"; sourceTree = "<group>"; };
+		D9BCE0696BCD319BFA4DDCC4 /* Pods-FridaayTv.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FridaayTv.release.xcconfig"; path = "Target Support Files/Pods-FridaayTv/Pods-FridaayTv.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E603D242AE15A3000525514 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				336D86692C198DDF00203FAF /* FridaayOttCore.framework in Frameworks */,
+				33B6E1D22AF127890062818D /* VTabView in Frameworks */,
+				A6CF890F9B9AE8885BB80A9F /* Pods_FridaayTv.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D392AE15A3200525514 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1C43E78BC22B5E84FCF356B /* Pods_FridaayTvTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D432AE15A3200525514 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E29C358A9A0E8ACFB7EB50BE /* Pods_FridaayTv_FridaayTvUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		332844C92B7CA64500B7D3A7 /* CommonViews */ = {
+			isa = PBXGroup;
+			children = (
+				332844CA2B7CA69D00B7D3A7 /* OttButtonTvView.swift */,
+			);
+			path = CommonViews;
+			sourceTree = "<group>";
+		};
+		335E521B2AFCE0420034FE7A /* CommonView */ = {
+			isa = PBXGroup;
+			children = (
+				335E521C2AFCE0710034FE7A /* Filter.swift */,
+				335E52222B03940B0034FE7A /* ErrorAlertTvView.swift */,
+			);
+			path = CommonView;
+			sourceTree = "<group>";
+		};
+		335E521E2AFD1DF20034FE7A /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				335E521F2AFD1E1B0034FE7A /* NotificationsTvView.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		33877F502AF4EB2D000AE5E8 /* SignIn */ = {
+			isa = PBXGroup;
+			children = (
+				33877F512AF4EB52000AE5E8 /* SignInTvView.swift */,
+			);
+			path = SignIn;
+			sourceTree = "<group>";
+		};
+		339CB9392AF3BBFD003C7A56 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				339CB93A2AF3BC57003C7A56 /* SearchTvView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		33B3F6152B6A6F45001A9BFC /* Lottie */ = {
+			isa = PBXGroup;
+			children = (
+				33B3F6162B6A6F94001A9BFC /* LottieTvView.swift */,
+			);
+			path = Lottie;
+			sourceTree = "<group>";
+		};
+		33B6E1CD2AF102080062818D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				33B6E1CE2AF1022B0062818D /* HomeTvView.swift */,
+				335E52172AFCBB0F0034FE7A /* CategoriesTvView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		33B6E1D32AF25F8C0062818D /* MovieInfo */ = {
+			isa = PBXGroup;
+			children = (
+				33B6E1D42AF25FB70062818D /* MovieInfoTvView.swift */,
+				33B6E1D62AF2816C0062818D /* MoreLikeThisTvView.swift */,
+			);
+			path = MovieInfo;
+			sourceTree = "<group>";
+		};
+		33C191ED2B0B466100FF1ACB /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				33C191EE2B0B469E00FF1ACB /* SplashTvView.swift */,
+				33B3F61A2B6A8BDF001A9BFC /* ContentTvView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		33C191F02B0C946500FF1ACB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				33B3F6182B6A71CA001A9BFC /* fridaay_logo.json */,
+				33C191F12B0C949500FF1ACB /* SceneDelegate.swift */,
+				3362FB4E2B8CBEFA00210A58 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		33C191F32B0C95B700FF1ACB /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				33C191F72B0C961100FF1ACB /* Login */,
+				33C191F42B0C95C800FF1ACB /* Main */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		33C191F42B0C95C800FF1ACB /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				33C191F52B0C95DE00FF1ACB /* MainViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		33C191F72B0C961100FF1ACB /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				33C191F82B0C962B00FF1ACB /* LoginViewController.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		33C191FA2B0C9E8600FF1ACB /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				33C191FB2B0C9EA700FF1ACB /* View */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		33C191FB2B0C9EA700FF1ACB /* View */ = {
+			isa = PBXGroup;
+			children = (
+				33C191FC2B0C9EB800FF1ACB /* ParentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		439BB0F0EF212DA63FA76751 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				336D86662C19850B00203FAF /* GoogleInteractiveMediaAds.xcframework */,
+				336D86612C1984DB00203FAF /* InstaPlaySDK.xcframework */,
+				33B6E1D82AF380350062818D /* FridaayOttCore.framework */,
+				1C8076CCE91B56DA3DFE20CA /* Pods_FridaayTv.framework */,
+				1DD14A208D91FA71697EB010 /* Pods_FridaayTv_FridaayTvUITests.framework */,
+				363EC0321BEEABAEF440BB19 /* Pods_FridaayTvTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6E603D1E2AE15A3000525514 = {
+			isa = PBXGroup;
+			children = (
+				336D86822C19910A00203FAF /* InstaPlaySDK.xcframework */,
+				6E603D292AE15A3000525514 /* FridaayTv */,
+				6E603D3F2AE15A3200525514 /* FridaayTvTests */,
+				6E603D492AE15A3200525514 /* FridaayTvUITests */,
+				6E603D282AE15A3000525514 /* Products */,
+				C2A77ED9673B935D3D8D472B /* Pods */,
+				439BB0F0EF212DA63FA76751 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		6E603D282AE15A3000525514 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E603D272AE15A3000525514 /* FridaayTv.app */,
+				6E603D3C2AE15A3200525514 /* FridaayTvTests.xctest */,
+				6E603D462AE15A3200525514 /* FridaayTvUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E603D292AE15A3000525514 /* FridaayTv */ = {
+			isa = PBXGroup;
+			children = (
+				33C191FA2B0C9E8600FF1ACB /* Onboarding */,
+				33C191F32B0C95B700FF1ACB /* Controllers */,
+				33C191F02B0C946500FF1ACB /* Resources */,
+				6E603DA32AE162E500525514 /* Colors */,
+				6E603DA02AE15CEA00525514 /* View */,
+				6E603D2A2AE15A3000525514 /* FridaayTvApp.swift */,
+				6E603D2C2AE15A3000525514 /* ContentView.swift */,
+				6E603D2E2AE15A3200525514 /* Assets.xcassets */,
+				6E603D332AE15A3200525514 /* Persistence.swift */,
+				6E603D352AE15A3200525514 /* FridaayTv.xcdatamodeld */,
+				6E603D302AE15A3200525514 /* Preview Content */,
+				33689BE32AF4B9280023E12C /* Info.plist */,
+			);
+			path = FridaayTv;
+			sourceTree = "<group>";
+		};
+		6E603D302AE15A3200525514 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				6E603D312AE15A3200525514 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		6E603D3F2AE15A3200525514 /* FridaayTvTests */ = {
+			isa = PBXGroup;
+			children = (
+				6E603D402AE15A3200525514 /* FridaayTvTests.swift */,
+			);
+			path = FridaayTvTests;
+			sourceTree = "<group>";
+		};
+		6E603D492AE15A3200525514 /* FridaayTvUITests */ = {
+			isa = PBXGroup;
+			children = (
+				6E603D4A2AE15A3200525514 /* FridaayTvUITests.swift */,
+				6E603D4C2AE15A3200525514 /* FridaayTvUITestsLaunchTests.swift */,
+			);
+			path = FridaayTvUITests;
+			sourceTree = "<group>";
+		};
+		6E603DA02AE15CEA00525514 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C1034DF52D3A7A1600BF9CB2 /* VideoPlayer */,
+				332844C92B7CA64500B7D3A7 /* CommonViews */,
+				33B3F6152B6A6F45001A9BFC /* Lottie */,
+				33C191ED2B0B466100FF1ACB /* Splash */,
+				335E521E2AFD1DF20034FE7A /* Notifications */,
+				335E521B2AFCE0420034FE7A /* CommonView */,
+				33877F502AF4EB2D000AE5E8 /* SignIn */,
+				339CB9392AF3BBFD003C7A56 /* Search */,
+				33B6E1D32AF25F8C0062818D /* MovieInfo */,
+				33B6E1CD2AF102080062818D /* Home */,
+				6E603DA82AEA53A700525514 /* Profile */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		6E603DA32AE162E500525514 /* Colors */ = {
+			isa = PBXGroup;
+			children = (
+				6E603DA42AE1631300525514 /* ColorPalette.swift */,
+				6E603DA62AE1641700525514 /* UIColorExtension.swift */,
+				335E52242B0396240034FE7A /* ColorTheme.swift */,
+			);
+			path = Colors;
+			sourceTree = "<group>";
+		};
+		6E603DA82AEA53A700525514 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				6E603DA12AE15D1000525514 /* EditProfileTvView.swift */,
+				6E603DA92AEA53F700525514 /* ChooseProfileView.swift */,
+				335E52192AFCDEE50034FE7A /* ChooseIconTvView.swift */,
+				332844C72B7CA4CD00B7D3A7 /* DeleteProfileTvView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		C1034DF52D3A7A1600BF9CB2 /* VideoPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				C1034DF62D3A7A4A00BF9CB2 /* VideoPlayerTvView.swift */,
+			);
+			path = VideoPlayer;
+			sourceTree = "<group>";
+		};
+		C2A77ED9673B935D3D8D472B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				00D626C0611B740BFCEB24C9 /* Pods-FridaayTv.debug.xcconfig */,
+				D9BCE0696BCD319BFA4DDCC4 /* Pods-FridaayTv.release.xcconfig */,
+				A59923BDC26191EEC353B10A /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */,
+				D14F8680CFBEF1BD9AC7757F /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */,
+				C8FF4BCB1C8C266B3D5F23AB /* Pods-FridaayTvTests.debug.xcconfig */,
+				1FC869775464BFF2FBB36928 /* Pods-FridaayTvTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E603D262AE15A3000525514 /* FridaayTv */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E603D502AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTv" */;
+			buildPhases = (
+				C40CBB1C3E33940E27FC00E0 /* [CP] Check Pods Manifest.lock */,
+				6E603D232AE15A3000525514 /* Sources */,
+				6E603D242AE15A3000525514 /* Frameworks */,
+				6E603D252AE15A3000525514 /* Resources */,
+				336D866B2C198DDF00203FAF /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FridaayTv;
+			packageProductDependencies = (
+				33B6E1D12AF127890062818D /* VTabView */,
+			);
+			productName = FridaayTv;
+			productReference = 6E603D272AE15A3000525514 /* FridaayTv.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6E603D3B2AE15A3200525514 /* FridaayTvTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E603D532AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTvTests" */;
+			buildPhases = (
+				63C5886CA9C595FD51219D14 /* [CP] Check Pods Manifest.lock */,
+				6E603D382AE15A3200525514 /* Sources */,
+				6E603D392AE15A3200525514 /* Frameworks */,
+				6E603D3A2AE15A3200525514 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E603D3E2AE15A3200525514 /* PBXTargetDependency */,
+			);
+			name = FridaayTvTests;
+			productName = FridaayTvTests;
+			productReference = 6E603D3C2AE15A3200525514 /* FridaayTvTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6E603D452AE15A3200525514 /* FridaayTvUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E603D562AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTvUITests" */;
+			buildPhases = (
+				76439106A9DEB45AB54D28A2 /* [CP] Check Pods Manifest.lock */,
+				6E603D422AE15A3200525514 /* Sources */,
+				6E603D432AE15A3200525514 /* Frameworks */,
+				6E603D442AE15A3200525514 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E603D482AE15A3200525514 /* PBXTargetDependency */,
+			);
+			name = FridaayTvUITests;
+			productName = FridaayTvUITests;
+			productReference = 6E603D462AE15A3200525514 /* FridaayTvUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6E603D1F2AE15A3000525514 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					6E603D262AE15A3000525514 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					6E603D3B2AE15A3200525514 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 6E603D262AE15A3000525514;
+					};
+					6E603D452AE15A3200525514 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 6E603D262AE15A3000525514;
+					};
+				};
+			};
+			buildConfigurationList = 6E603D222AE15A3000525514 /* Build configuration list for PBXProject "FridaayTv" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6E603D1E2AE15A3000525514;
+			packageReferences = (
+				33B6E1D02AF127890062818D /* XCRemoteSwiftPackageReference "swiftui-vertical-tab-view" */,
+			);
+			productRefGroup = 6E603D282AE15A3000525514 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E603D262AE15A3000525514 /* FridaayTv */,
+				6E603D3B2AE15A3200525514 /* FridaayTvTests */,
+				6E603D452AE15A3200525514 /* FridaayTvUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E603D252AE15A3000525514 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E603D322AE15A3200525514 /* Preview Assets.xcassets in Resources */,
+				3362FB4C2B8CBEFA00210A58 /* Localizable.strings in Resources */,
+				33B3F6192B6A71CA001A9BFC /* fridaay_logo.json in Resources */,
+				6E603D2F2AE15A3200525514 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D3A2AE15A3200525514 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D442AE15A3200525514 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		63C5886CA9C595FD51219D14 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FridaayTvTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		76439106A9DEB45AB54D28A2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FridaayTv-FridaayTvUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C40CBB1C3E33940E27FC00E0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FridaayTv-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E603D232AE15A3000525514 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E603DA22AE15D1000525514 /* EditProfileTvView.swift in Sources */,
+				33C191F62B0C95DE00FF1ACB /* MainViewController.swift in Sources */,
+				33B3F61B2B6A8BDF001A9BFC /* ContentTvView.swift in Sources */,
+				33877F522AF4EB52000AE5E8 /* SignInTvView.swift in Sources */,
+				33C191F92B0C962B00FF1ACB /* LoginViewController.swift in Sources */,
+				6E603DA72AE1641700525514 /* UIColorExtension.swift in Sources */,
+				C1034DF72D3A7A4A00BF9CB2 /* VideoPlayerTvView.swift in Sources */,
+				6E603D372AE15A3200525514 /* FridaayTv.xcdatamodeld in Sources */,
+				6E603D342AE15A3200525514 /* Persistence.swift in Sources */,
+				33C191EF2B0B469E00FF1ACB /* SplashTvView.swift in Sources */,
+				339CB93B2AF3BC57003C7A56 /* SearchTvView.swift in Sources */,
+				335E52252B0396240034FE7A /* ColorTheme.swift in Sources */,
+				332844C82B7CA4CE00B7D3A7 /* DeleteProfileTvView.swift in Sources */,
+				332844CB2B7CA69D00B7D3A7 /* OttButtonTvView.swift in Sources */,
+				33C191F22B0C949500FF1ACB /* SceneDelegate.swift in Sources */,
+				33B3F6172B6A6F94001A9BFC /* LottieTvView.swift in Sources */,
+				33B6E1D72AF2816C0062818D /* MoreLikeThisTvView.swift in Sources */,
+				6E603D2D2AE15A3000525514 /* ContentView.swift in Sources */,
+				335E52182AFCBB0F0034FE7A /* CategoriesTvView.swift in Sources */,
+				6E603D2B2AE15A3000525514 /* FridaayTvApp.swift in Sources */,
+				335E52232B03940B0034FE7A /* ErrorAlertTvView.swift in Sources */,
+				33C191FD2B0C9EB800FF1ACB /* ParentView.swift in Sources */,
+				335E521A2AFCDEE50034FE7A /* ChooseIconTvView.swift in Sources */,
+				33B6E1CF2AF1022B0062818D /* HomeTvView.swift in Sources */,
+				33B6E1D52AF25FB70062818D /* MovieInfoTvView.swift in Sources */,
+				335E521D2AFCE0710034FE7A /* Filter.swift in Sources */,
+				6E603DA52AE1631300525514 /* ColorPalette.swift in Sources */,
+				335E52202AFD1E1C0034FE7A /* NotificationsTvView.swift in Sources */,
+				6E603DAA2AEA53F700525514 /* ChooseProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D382AE15A3200525514 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E603D412AE15A3200525514 /* FridaayTvTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E603D422AE15A3200525514 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E603D4B2AE15A3200525514 /* FridaayTvUITests.swift in Sources */,
+				6E603D4D2AE15A3200525514 /* FridaayTvUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6E603D3E2AE15A3200525514 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6E603D262AE15A3000525514 /* FridaayTv */;
+			targetProxy = 6E603D3D2AE15A3200525514 /* PBXContainerItemProxy */;
+		};
+		6E603D482AE15A3200525514 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6E603D262AE15A3000525514 /* FridaayTv */;
+			targetProxy = 6E603D472AE15A3200525514 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		3362FB4E2B8CBEFA00210A58 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3362FB4D2B8CBEFA00210A58 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6E603D4E2AE15A3200525514 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+			};
+			name = Debug;
+		};
+		6E603D4F2AE15A3200525514 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6E603D512AE15A3200525514 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00D626C0611B740BFCEB24C9 /* Pods-FridaayTv.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FridaayTv/Preview Content\"";
+				DEVELOPMENT_TEAM = 9VDGXR5XR6;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "/Users/dhanush/Downloads/cbf_ios-Oct14thRelease/FridaayTelevision/FridaayTv/Info.plist";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.6;
+			};
+			name = Debug;
+		};
+		6E603D522AE15A3200525514 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D9BCE0696BCD319BFA4DDCC4 /* Pods-FridaayTv.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FridaayTv/Preview Content\"";
+				DEVELOPMENT_TEAM = 9VDGXR5XR6;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "/Users/dhanush/Downloads/cbf_ios-Oct14thRelease/FridaayTelevision/FridaayTv/Info.plist";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 16.6;
+			};
+			name = Release;
+		};
+		6E603D542AE15A3200525514 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C8FF4BCB1C8C266B3D5F23AB /* Pods-FridaayTvTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R54NXHLW9V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTvTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FridaayTv.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FridaayTv";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+			};
+			name = Debug;
+		};
+		6E603D552AE15A3200525514 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1FC869775464BFF2FBB36928 /* Pods-FridaayTvTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R54NXHLW9V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTvTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FridaayTv.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FridaayTv";
+				TVOS_DEPLOYMENT_TARGET = 16.1;
+			};
+			name = Release;
+		};
+		6E603D572AE15A3200525514 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A59923BDC26191EEC353B10A /* Pods-FridaayTv-FridaayTvUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R54NXHLW9V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTvUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = FridaayTv;
+			};
+			name = Debug;
+		};
+		6E603D582AE15A3200525514 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D14F8680CFBEF1BD9AC7757F /* Pods-FridaayTv-FridaayTvUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R54NXHLW9V;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ott.dns.platform.tv.FridaayTvUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = FridaayTv;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E603D222AE15A3000525514 /* Build configuration list for PBXProject "FridaayTv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E603D4E2AE15A3200525514 /* Debug */,
+				6E603D4F2AE15A3200525514 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E603D502AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E603D512AE15A3200525514 /* Debug */,
+				6E603D522AE15A3200525514 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E603D532AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTvTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E603D542AE15A3200525514 /* Debug */,
+				6E603D552AE15A3200525514 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E603D562AE15A3200525514 /* Build configuration list for PBXNativeTarget "FridaayTvUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E603D572AE15A3200525514 /* Debug */,
+				6E603D582AE15A3200525514 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		33B6E1D02AF127890062818D /* XCRemoteSwiftPackageReference "swiftui-vertical-tab-view" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lorenzofiamingo/swiftui-vertical-tab-view";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		33B6E1D12AF127890062818D /* VTabView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 33B6E1D02AF127890062818D /* XCRemoteSwiftPackageReference "swiftui-vertical-tab-view" */;
+			productName = VTabView;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		6E603D352AE15A3200525514 /* FridaayTv.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				6E603D362AE15A3200525514 /* FridaayTv.xcdatamodel */,
+			);
+			currentVersion = 6E603D362AE15A3200525514 /* FridaayTv.xcdatamodel */;
+			path = FridaayTv.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 6E603D1F2AE15A3000525514 /* Project object */;
+}

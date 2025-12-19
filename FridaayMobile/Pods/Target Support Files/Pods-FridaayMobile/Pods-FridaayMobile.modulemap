@@ -1,0 +1,6 @@
+framework module Pods_FridaayMobile {
+  umbrella header "Pods-FridaayMobile-umbrella.h"
+
+  export *
+  module * { export * }
+}

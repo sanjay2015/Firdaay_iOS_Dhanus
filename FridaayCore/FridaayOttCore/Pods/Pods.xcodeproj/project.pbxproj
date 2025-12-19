@@ -1,0 +1,571 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20AED2D6B3F31F2C58EF7D9E586B275A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		68EB59861B77F1F5739EB6C70D4FA17F /* Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3D1C7A9C2A0771328EC873CD4E44977F /* Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m */; };
+		955D999C41A5B7434B8CC5EE31649C03 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		C730A5A0DA82A4C658DA595D49EB99DF /* Pods-FridaayOttCore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 38D997E7F336BCDA257A5D1E29F7357F /* Pods-FridaayOttCore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E0BA559F76230A141F8E18D62722AB68 /* Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 593559DC3E17CF886C308023D02CC879 /* Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E4FFDE70B650EFB194AC200171A2A01B /* Pods-FridaayOttCore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EBB8B96C20DC0F93ABD8F898A117233E /* Pods-FridaayOttCore-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		080F272C6ED36B79290BF801050990B0 /* Pods-FridaayOttCore-FridaayOttCoreTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayOttCore-FridaayOttCoreTests.release.xcconfig"; sourceTree = "<group>"; };
+		2A20B44603C30E1FD3D5656739DB4004 /* Pods-FridaayOttCore-FridaayOttCoreTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayOttCore-FridaayOttCoreTests.debug.xcconfig"; sourceTree = "<group>"; };
+		38D997E7F336BCDA257A5D1E29F7357F /* Pods-FridaayOttCore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FridaayOttCore-umbrella.h"; sourceTree = "<group>"; };
+		3D1C7A9C2A0771328EC873CD4E44977F /* Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m"; sourceTree = "<group>"; };
+		47958C664F031A1E44C6A9946A90BE2A /* Pods-FridaayOttCore-FridaayOttCoreTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayOttCore-FridaayOttCoreTests-Info.plist"; sourceTree = "<group>"; };
+		53628F9923DFA8B10F13EBE0508C1A81 /* Pods-FridaayOttCore-FridaayOttCoreTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FridaayOttCore-FridaayOttCoreTests"; path = Pods_FridaayOttCore_FridaayOttCoreTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		593559DC3E17CF886C308023D02CC879 /* Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h"; sourceTree = "<group>"; };
+		594F7B2E6B432C9961E2E3DF4A7F3564 /* Pods-FridaayOttCore-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayOttCore-acknowledgements.plist"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7BF4B9C68050E57B0FA6B9B8A5CF698E /* Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		BB5A59AAFFBC8641EABF4AABB353DE36 /* Pods-FridaayOttCore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FridaayOttCore.modulemap"; sourceTree = "<group>"; };
+		BCA73EFC021542D5000B89FA61BAC1B1 /* Pods-FridaayOttCore */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-FridaayOttCore"; path = Pods_FridaayOttCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF4104FBEECF4D17719F2DD2BB6514FA /* Pods-FridaayOttCore-FridaayOttCoreTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-FridaayOttCore-FridaayOttCoreTests.modulemap"; sourceTree = "<group>"; };
+		CAFFEFF7BA625E74A6B59DAD4F9D4EA1 /* Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		CF9010F8EC8CE6ECA57F335E588B967F /* Pods-FridaayOttCore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayOttCore.debug.xcconfig"; sourceTree = "<group>"; };
+		DA085A8FFC5370B283E96CC0D0D23632 /* Pods-FridaayOttCore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-FridaayOttCore.release.xcconfig"; sourceTree = "<group>"; };
+		E5C5FF656C720AEBFCEB5FE9C7F5D6B9 /* Pods-FridaayOttCore-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-FridaayOttCore-acknowledgements.markdown"; sourceTree = "<group>"; };
+		EBB8B96C20DC0F93ABD8F898A117233E /* Pods-FridaayOttCore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-FridaayOttCore-dummy.m"; sourceTree = "<group>"; };
+		F2B2D856AEB89F677F687AC366C8443D /* Pods-FridaayOttCore-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-FridaayOttCore-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C0367774BADEEA1D1F9F502A03DAFA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				955D999C41A5B7434B8CC5EE31649C03 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0D56AB33B01BBA8B66330D240179F7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20AED2D6B3F31F2C58EF7D9E586B275A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		8D5F94D18905041D77CB3B98DFDF132C /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				957B0DAE70D61C4504F43A75E8AAF5DD /* Pods-FridaayOttCore */,
+				F6E5881BCF69371D508447E9F53BC7C0 /* Pods-FridaayOttCore-FridaayOttCoreTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		957B0DAE70D61C4504F43A75E8AAF5DD /* Pods-FridaayOttCore */ = {
+			isa = PBXGroup;
+			children = (
+				BB5A59AAFFBC8641EABF4AABB353DE36 /* Pods-FridaayOttCore.modulemap */,
+				E5C5FF656C720AEBFCEB5FE9C7F5D6B9 /* Pods-FridaayOttCore-acknowledgements.markdown */,
+				594F7B2E6B432C9961E2E3DF4A7F3564 /* Pods-FridaayOttCore-acknowledgements.plist */,
+				EBB8B96C20DC0F93ABD8F898A117233E /* Pods-FridaayOttCore-dummy.m */,
+				F2B2D856AEB89F677F687AC366C8443D /* Pods-FridaayOttCore-Info.plist */,
+				38D997E7F336BCDA257A5D1E29F7357F /* Pods-FridaayOttCore-umbrella.h */,
+				CF9010F8EC8CE6ECA57F335E588B967F /* Pods-FridaayOttCore.debug.xcconfig */,
+				DA085A8FFC5370B283E96CC0D0D23632 /* Pods-FridaayOttCore.release.xcconfig */,
+			);
+			name = "Pods-FridaayOttCore";
+			path = "Target Support Files/Pods-FridaayOttCore";
+			sourceTree = "<group>";
+		};
+		C98E640210A61141580DE3343FC2C875 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BCA73EFC021542D5000B89FA61BAC1B1 /* Pods-FridaayOttCore */,
+				53628F9923DFA8B10F13EBE0508C1A81 /* Pods-FridaayOttCore-FridaayOttCoreTests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				C98E640210A61141580DE3343FC2C875 /* Products */,
+				8D5F94D18905041D77CB3B98DFDF132C /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F6E5881BCF69371D508447E9F53BC7C0 /* Pods-FridaayOttCore-FridaayOttCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				BF4104FBEECF4D17719F2DD2BB6514FA /* Pods-FridaayOttCore-FridaayOttCoreTests.modulemap */,
+				CAFFEFF7BA625E74A6B59DAD4F9D4EA1 /* Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.markdown */,
+				7BF4B9C68050E57B0FA6B9B8A5CF698E /* Pods-FridaayOttCore-FridaayOttCoreTests-acknowledgements.plist */,
+				3D1C7A9C2A0771328EC873CD4E44977F /* Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m */,
+				47958C664F031A1E44C6A9946A90BE2A /* Pods-FridaayOttCore-FridaayOttCoreTests-Info.plist */,
+				593559DC3E17CF886C308023D02CC879 /* Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h */,
+				2A20B44603C30E1FD3D5656739DB4004 /* Pods-FridaayOttCore-FridaayOttCoreTests.debug.xcconfig */,
+				080F272C6ED36B79290BF801050990B0 /* Pods-FridaayOttCore-FridaayOttCoreTests.release.xcconfig */,
+			);
+			name = "Pods-FridaayOttCore-FridaayOttCoreTests";
+			path = "Target Support Files/Pods-FridaayOttCore-FridaayOttCoreTests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		9C1EEB06366099288CE3DF41C86103B9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C730A5A0DA82A4C658DA595D49EB99DF /* Pods-FridaayOttCore-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8AB7B9EF3B2F67D90EACD8F972BD862 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0BA559F76230A141F8E18D62722AB68 /* Pods-FridaayOttCore-FridaayOttCoreTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		10D7A08DA11C5BCF69A46F41D2B7F6DE /* Pods-FridaayOttCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E797C957EA6AD732BD3C0E57AC325FF2 /* Build configuration list for PBXNativeTarget "Pods-FridaayOttCore" */;
+			buildPhases = (
+				9C1EEB06366099288CE3DF41C86103B9 /* Headers */,
+				B7DDDEC4D63DCDE8C9379DFC4B3CB0D3 /* Sources */,
+				C0D56AB33B01BBA8B66330D240179F7E /* Frameworks */,
+				2EE80BD0EEE290C78FA649AAF2DE5C54 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-FridaayOttCore";
+			productName = Pods_FridaayOttCore;
+			productReference = BCA73EFC021542D5000B89FA61BAC1B1 /* Pods-FridaayOttCore */;
+			productType = "com.apple.product-type.framework";
+		};
+		81832C09F3632E458BA5AED309E065CB /* Pods-FridaayOttCore-FridaayOttCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44D1729F47AD4CF57F35E0E76A0DD38B /* Build configuration list for PBXNativeTarget "Pods-FridaayOttCore-FridaayOttCoreTests" */;
+			buildPhases = (
+				B8AB7B9EF3B2F67D90EACD8F972BD862 /* Headers */,
+				FB7AFE8BE89BF8BB502DDD392E333EB2 /* Sources */,
+				0C0367774BADEEA1D1F9F502A03DAFA5 /* Frameworks */,
+				E3018CBF09021AD0985D7B0A1D6AA9CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-FridaayOttCore-FridaayOttCoreTests";
+			productName = Pods_FridaayOttCore_FridaayOttCoreTests;
+			productReference = 53628F9923DFA8B10F13EBE0508C1A81 /* Pods-FridaayOttCore-FridaayOttCoreTests */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1300;
+				LastUpgradeCheck = 1300;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = C98E640210A61141580DE3343FC2C875 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10D7A08DA11C5BCF69A46F41D2B7F6DE /* Pods-FridaayOttCore */,
+				81832C09F3632E458BA5AED309E065CB /* Pods-FridaayOttCore-FridaayOttCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2EE80BD0EEE290C78FA649AAF2DE5C54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3018CBF09021AD0985D7B0A1D6AA9CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B7DDDEC4D63DCDE8C9379DFC4B3CB0D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4FFDE70B650EFB194AC200171A2A01B /* Pods-FridaayOttCore-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB7AFE8BE89BF8BB502DDD392E333EB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68EB59861B77F1F5739EB6C70D4FA17F /* Pods-FridaayOttCore-FridaayOttCoreTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1FBF108A308D29ECDD8744712A3C4F2E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 080F272C6ED36B79290BF801050990B0 /* Pods-FridaayOttCore-FridaayOttCoreTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayOttCore-FridaayOttCoreTests/Pods-FridaayOttCore-FridaayOttCoreTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayOttCore-FridaayOttCoreTests/Pods-FridaayOttCore-FridaayOttCoreTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		3AFC92CD980CCD2975C8B7BABA135EF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF9010F8EC8CE6ECA57F335E588B967F /* Pods-FridaayOttCore.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayOttCore/Pods-FridaayOttCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayOttCore/Pods-FridaayOttCore.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		E369E0060D901993B91C8D3F9FC6F93B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA085A8FFC5370B283E96CC0D0D23632 /* Pods-FridaayOttCore.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayOttCore/Pods-FridaayOttCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayOttCore/Pods-FridaayOttCore.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		EF3E4BFE0D7CFB8C6DD99F5CF3593685 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2A20B44603C30E1FD3D5656739DB4004 /* Pods-FridaayOttCore-FridaayOttCoreTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-FridaayOttCore-FridaayOttCoreTests/Pods-FridaayOttCore-FridaayOttCoreTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-FridaayOttCore-FridaayOttCoreTests/Pods-FridaayOttCore-FridaayOttCoreTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		44D1729F47AD4CF57F35E0E76A0DD38B /* Build configuration list for PBXNativeTarget "Pods-FridaayOttCore-FridaayOttCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF3E4BFE0D7CFB8C6DD99F5CF3593685 /* Debug */,
+				1FBF108A308D29ECDD8744712A3C4F2E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E797C957EA6AD732BD3C0E57AC325FF2 /* Build configuration list for PBXNativeTarget "Pods-FridaayOttCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AFC92CD980CCD2975C8B7BABA135EF1 /* Debug */,
+				E369E0060D901993B91C8D3F9FC6F93B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

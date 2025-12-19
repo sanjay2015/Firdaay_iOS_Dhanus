@@ -1,0 +1,11 @@
+framework module InstaPlaySDK {
+  umbrella header "InstaPlaySDK.h"
+  export *
+
+  module * { export * }
+}
+
+module InstaPlaySDK.Swift {
+  header "InstaPlaySDK-Swift.h"
+  requires objc
+}

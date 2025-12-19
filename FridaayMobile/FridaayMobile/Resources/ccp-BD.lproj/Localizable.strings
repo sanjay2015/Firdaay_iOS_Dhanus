@@ -1,0 +1,53 @@
+"action_getting_started" = "Getting Started";
+"action_privacy" = "PRIVACY";
+"action_sign_in" = "SIGN IN";
+"action_help" = "HELP";
+"action_faq" = "FAQs";
+"action_watch" = "Ready to watch?";
+"action_email_sign_in" = "Enter your email to create or sign in to your\naccount";
+"action_email_hint" = "Email/Phone";
+"action_getting_started_button" = "GETTING STARTED";
+"action_password_hint" = "Password (4-60 characters)";
+"action_sign_in_button" = "Sign In";
+"action_need_help" = "Need help?";
+"action_new_sign_up" = "New to Fridaay? Sign up now";
+"action_something_went_wrong" = "Something Went Wrong";
+"action_error_code_uc40007" = "ERROR CODE: UC40007";
+"action_otp_placeholder" = "O  T  P";
+"action_confirm" = "CONFIRM";
+"action_profile_name" = "Profile name";
+"action_children_profile" = "Children's Profile";
+"action_children_restriction" = "Made for children 12 and under,but parents have all the control";
+"action_button_done" = "Done";
+"action_delete_profile" = "Delete Profile";
+"action_delete_profile_alert_confirmation" = "Are you sure you want to delete profile?";
+"action_delete_profile_alert" = "This profiles history will be gone forever, and you won't be able to access it again";
+"action_keep_profile" = "Keep Profile";
+"action_already_member" = "Already a member?";
+"action_user_already_exists" = "User already exists";
+"action_whos_watching" = "Who's watching?";
+"action_add_profile" = "Add Profile";
+"action_error_code %@" = "ERROR CODE:  %@";
+"action_already_member_and_sign_in" = "Already a member? Sign in now";
+"action_auth_error" = "Authentication Error";
+"action_home" = "Home";
+"action_categories" = "Categories";
+
+
+// System Error UNICode:
+"sys_error_uc40001" = "We are unable to connect to our server, please verify that you have an active internet connection.";
+"sys_error_uc40002" = "Our server has encountered an error for which resolution is not set. We are sorry for the inconvenience as current request cannot be processed.";
+"sys_error_uc40003" = "We are sorry, this request appears to be unauthorized. If this is a mistake please login again , if the issue still persist please contact our support.";
+"sys_error_uc40004" = "An IO error has occured which is not allowing the application to proceed, please try again later.";
+"sys_error_uc40005" = "Sorry, this request cannot be processed by our server at this time, please try again after sometime";
+"sys_error_uc40006" = "Sorry, this request cannot be processed at this time please try again later.";
+"sys_error_uc40007" = "Application has encountered an error for which a resolution is not set. Please contact the support if this issue persist.";
+"sys_error_uc40008" = "Please verify that you have signed up for our service, if you are a registered user then please verify the username and password.";
+"sys_error_uc40009" = "An unexpected issue has occurred from which application can gracefully recover. However, application cannot proceed from this point. Contact our support if this issue is persistent.";
+"sys_error_uc40010" = "Sorry, the requested resource could not be found.";
+"sys_error_uc40011" = "It appears this user account is already available in our system, we will forward you to the Sign In.";
+
+// Action Error Message:
+"action_error_uc40008" = "Authentication Failed";
+"action_error_uc40009" = "Validation Error";
+"action_error_uc40011" = "Existing account found !";

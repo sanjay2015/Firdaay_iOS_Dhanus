@@ -1,0 +1,115 @@
+{
+  "identifier" : "80736761",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "49.99",
+      "familyShareable" : false,
+      "internalID" : "6502505486",
+      "localizations" : [
+        {
+          "description" : "Fridaay unmatched entertainment in Bengal",
+          "displayName" : "Fridaay Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "fridaay_subscription_1y",
+      "referenceName" : "fridaay subscription",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "49.99",
+      "familyShareable" : false,
+      "internalID" : "6502965964",
+      "localizations" : [
+        {
+          "description" : "Fridaay unmatched entertainment in Bengal",
+          "displayName" : "Fridaay Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "fridaay_999_1y",
+      "referenceName" : "fridaay subscription 1 year",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6503159769",
+      "localizations" : [
+        {
+          "description" : "Fridaay unmatched entertainment in bengali",
+          "displayName" : "Fridaay Subscription",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "fridaay_499_3m",
+      "referenceName" : "fridaay subscription 3 months",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6483252754",
+    "_developerTeamID" : "9VDGXR5XR6",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 738255770.77990305,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

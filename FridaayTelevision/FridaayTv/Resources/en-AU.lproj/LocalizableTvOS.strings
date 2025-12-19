@@ -1,0 +1,27 @@
+/* 
+  LocalizableTvOS.strings
+  FridaayTv
+
+  Created by Inovatrik on 26/02/24.
+  
+*/
+
+
+// System Error UNICode:
+"sys_error_uc40001" = "We are unable to connect to our server, please verify that you have an active internet connection.";
+"sys_error_uc40002" = "Our server has encountered an error for which resolution is not set. We are sorry for the inconvenience as current request cannot be processed.";
+"sys_error_uc40003" = "We are sorry, this request appears to be unauthorized. If this is a mistake please login again , if the issue still persist please contact our support.";
+"sys_error_uc40004" = "An IO error has occured which is not allowing the application to proceed, please try again later.";
+"sys_error_uc40005" = "Sorry, this request cannot be processed by our server at this time, please try again after sometime";
+"sys_error_uc40006" = "Sorry, this request cannot be processed at this time please try again later.";
+"sys_error_uc40007" = "Application has encountered an error for which a resolution is not set. Please contact the support if this issue persist.";
+"sys_error_uc40008" = "Please verify that you have signed up for our service, if you are a registered user then please verify the username and password.";
+"sys_error_uc40009" = "Limit exceed you can create upto five profile";
+"sys_error_uc40010" = "Sorry, the requested resource could not be found.";
+"sys_error_uc40011" = "It appears this user account is already available in our system, we will forward you to the Sign In.";
+
+// Action Error Message:
+"action_error_uc40001" = "No Network Connectivity";
+"action_error_uc40008" = "Authentication Failed";
+"action_error_uc40009" = "Validation Error";
+"action_error_uc40011" = "Existing account found !";

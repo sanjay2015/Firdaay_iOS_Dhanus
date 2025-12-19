@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="12px" viewBox="0 0 12 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>9F79F928-82D1-4066-8762-FC93275FE139</title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="12" height="12"></rect>
+    </defs>
+    <g id="Assets-for-iOS" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Series_Movies_Detail_Assets_Guide_Mobile" transform="translate(-100.000000, -2061.000000)">
+            <g id="Path-3" transform="translate(100.000000, 2061.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="Mask"></g>
+                <polyline stroke="#FFFFFF" stroke-width="1.49951436" stroke-linecap="round" stroke-linejoin="round" mask="url(#mask-2)" points="2 5.00115115 6 9 10 5"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

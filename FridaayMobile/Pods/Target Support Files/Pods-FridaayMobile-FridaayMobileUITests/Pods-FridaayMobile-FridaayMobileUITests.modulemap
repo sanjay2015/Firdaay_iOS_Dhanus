@@ -1,0 +1,6 @@
+framework module Pods_FridaayMobile_FridaayMobileUITests {
+  umbrella header "Pods-FridaayMobile-FridaayMobileUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
